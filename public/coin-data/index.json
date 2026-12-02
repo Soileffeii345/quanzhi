@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-26T07:30:30.525Z",
-  "totalCoins": 2763,
-  "totalSales": 9998,
+  "generatedAt": "2026-12-02T20:48:40.548Z",
+  "totalCoins": 2757,
+  "totalSales": 9976,
   "coins": [
     {
       "coinName": "2025年中国龙31.104克普制银币",
@@ -16,7 +16,7 @@
     {
       "coinName": "2026年生肖",
       "slug": "7e211c08",
-      "saleCount": 251,
+      "saleCount": 249,
       "keywords": "钞,2026年,生肖,年马,马年,年生,肖纪,纪念,念钞,钞元,币,年丙,丙午,午马,肖流,流通,通纪,念币,元连,连号,号十,十枚,号枚,元三,三枚,元四,四枚,号二,二枚,元二,币二,年甲,甲午",
       "latestPrice": 280,
       "latestDate": "2026-08-08 21:47:05",
@@ -46,7 +46,7 @@
     {
       "coinName": "2025年生肖",
       "slug": "7e21a869",
-      "saleCount": 166,
+      "saleCount": 165,
       "keywords": "钞,2025年,生肖,年蛇,蛇年,年生,肖纪,纪念,念钞,钞元,元二,二枚,元连,连号,号十,十枚,号二,元三,三枚,元四,四枚,币,年乙,乙巳,巳蛇,肖流,流通,通纪,念币,币二",
       "latestPrice": 320,
       "latestDate": "2026-08-11 19:54:20",
@@ -66,7 +66,7 @@
     {
       "coinName": "2024年龙钞",
       "slug": "7e1ca708",
-      "saleCount": 85,
+      "saleCount": 84,
       "keywords": "钞,2024年,年龙,龙钞,钞元,元连,连号,号十,十枚,元二,二枚,元三,三枚,号三",
       "latestPrice": 150,
       "latestDate": "2026-08-08 21:45:35",
@@ -114,16 +114,6 @@
       "priceHigh": 10800
     },
     {
-      "coinName": "第四套/第四版人民币1980年版1元",
-      "slug": "784a7caf",
-      "saleCount": 59,
-      "keywords": "币,1980年,第四,四套,套第,四版,版人,人民,民币,币年,年版,版元,元中,中国,国龙,龙荧,荧光,光版,金,元红,红金,金龙,元二,二枚,元金,龙王,王荧",
-      "latestPrice": 240,
-      "latestDate": "2026-08-11 19:41:50",
-      "priceLow": 15,
-      "priceHigh": 1420
-    },
-    {
       "coinName": "第三版人民币5角平版无水印",
       "slug": "3ae25734",
       "saleCount": 58,
@@ -132,6 +122,16 @@
       "latestDate": "2026-08-08 21:45:05",
       "priceLow": 60,
       "priceHigh": 4850
+    },
+    {
+      "coinName": "第四套/第四版人民币1980年版1元",
+      "slug": "784a7caf",
+      "saleCount": 57,
+      "keywords": "币,1980年,第四,四套,套第,四版,版人,人民,民币,币年,年版,版元,元中,中国,国龙,龙荧,荧光,光版,金,元红,红金,金龙,元二,二枚,元金,龙王,王荧",
+      "latestPrice": 240,
+      "latestDate": "2026-08-11 19:41:50",
+      "priceLow": 15,
+      "priceHigh": 1420
     },
     {
       "coinName": "第三版人民币10元",
@@ -156,7 +156,7 @@
     {
       "coinName": "第四套/第四版人民币1990年版1元",
       "slug": "7a9fa550",
-      "saleCount": 52,
+      "saleCount": 51,
       "keywords": "币,1990年,第四,四套,套第,四版,版人,人民,民币,币年,年版,版元",
       "latestPrice": 30,
       "latestDate": "2026-08-11 20:02:50",
@@ -194,16 +194,6 @@
       "priceHigh": 31135
     },
     {
-      "coinName": "2018年人民币发行70周年纪念钞伍拾圆",
-      "slug": "638ee57e",
-      "saleCount": 42,
-      "keywords": "币,钞,2018年,年人,人民,民币,币发,发行,行周,周年,年纪,纪念,念钞,钞伍,伍拾,拾圆,圆二,二枚,圆三,三枚",
-      "latestPrice": 150,
-      "latestDate": "2026-08-11 19:01:35",
-      "priceLow": 70,
-      "priceHigh": 330
-    },
-    {
       "coinName": "第三版人民币2角红冠3罗马凸版",
       "slug": "37c4084a",
       "saleCount": 42,
@@ -222,6 +212,16 @@
       "latestDate": "2026-08-08 21:08:20",
       "priceLow": 70,
       "priceHigh": 4700
+    },
+    {
+      "coinName": "2018年人民币发行70周年纪念钞伍拾圆",
+      "slug": "638ee57e",
+      "saleCount": 40,
+      "keywords": "币,钞,2018年,年人,人民,民币,币发,发行,行周,周年,年纪,纪念,念钞,钞伍,伍拾,拾圆,圆二,二枚,圆三,三枚",
+      "latestPrice": 150,
+      "latestDate": "2026-08-11 19:01:35",
+      "priceLow": 70,
+      "priceHigh": 330
     },
     {
       "coinName": "第三版人民币5元",
@@ -384,16 +384,6 @@
       "priceHigh": 27345
     },
     {
-      "coinName": "第四套/第四版人民币1996年版1元",
-      "slug": "7b0c3856",
-      "saleCount": 25,
-      "keywords": "币,1996年,第四,四套,套第,四版,版人,人民,民币,币年,年版,版元,元二,二枚",
-      "latestPrice": 220,
-      "latestDate": "2026-10-05 19:15:10",
-      "priceLow": 60,
-      "priceHigh": 13400
-    },
-    {
       "coinName": "日本银行券",
       "slug": "76f886b0",
       "saleCount": 25,
@@ -412,6 +402,16 @@
       "latestDate": "2026-04-24 10:04:18",
       "priceLow": 3600,
       "priceHigh": 9600
+    },
+    {
+      "coinName": "第四套/第四版人民币1996年版1元",
+      "slug": "7b0c3856",
+      "saleCount": 24,
+      "keywords": "币,1996年,第四,四套,套第,四版,版人,人民,民币,币年,年版,版元,元二,二枚",
+      "latestPrice": 220,
+      "latestDate": "2026-10-05 19:15:10",
+      "priceLow": 60,
+      "priceHigh": 13400
     },
     {
       "coinName": "第三版人民币2元五星水印",
@@ -584,16 +584,6 @@
       "priceHigh": 10600
     },
     {
-      "coinName": "第四套/第四版人民币1980年版2元",
-      "slug": "784a7cd0",
-      "saleCount": 20,
-      "keywords": "币,1980年,第四,四套,套第,四版,版人,人民,民币,币年,年版,版元,元绿,绿钻,钻荧,荧光,光版,元十,十枚,枚绿,元连,连号,号枚,元二,二枚",
-      "latestPrice": 310,
-      "latestDate": "2026-10-10 21:56:05",
-      "priceLow": 40,
-      "priceHigh": 510
-    },
-    {
       "coinName": "1999年建国",
       "slug": "4a60612c",
       "saleCount": 19,
@@ -654,14 +644,14 @@
       "priceHigh": 4850
     },
     {
-      "coinName": "第四套/第四版人民币1980年版2角",
-      "slug": "784ab55f",
+      "coinName": "第四套/第四版人民币1980年版2元",
+      "slug": "784a7cd0",
       "saleCount": 18,
-      "keywords": "币,1980年,第四,四套,套第,四版,版人,人民,民币,币年,年版,版角,角三,三枚,角二,二枚",
-      "latestPrice": 300,
-      "latestDate": "2026-08-08 21:44:50",
-      "priceLow": 75,
-      "priceHigh": 1440
+      "keywords": "币,1980年,第四,四套,套第,四版,版人,人民,民币,币年,年版,版元,元绿,绿钻,钻荧,荧光,光版,元十,十枚,枚绿,元连,连号,号枚,元二,二枚",
+      "latestPrice": 310,
+      "latestDate": "2026-10-10 21:56:05",
+      "priceLow": 40,
+      "priceHigh": 510
     },
     {
       "coinName": "1949年银币",
@@ -742,6 +732,16 @@
       "latestDate": "2026-01-24 19:36:45",
       "priceLow": 7265,
       "priceHigh": 11930
+    },
+    {
+      "coinName": "第四套/第四版人民币1980年版2角",
+      "slug": "784ab55f",
+      "saleCount": 17,
+      "keywords": "币,1980年,第四,四套,套第,四版,版人,人民,民币,币年,年版,版角,角三,三枚,角二,二枚",
+      "latestPrice": 300,
+      "latestDate": "2026-08-08 21:44:50",
+      "priceLow": 75,
+      "priceHigh": 1440
     },
     {
       "coinName": "2026年3克精制金币",
@@ -1494,16 +1494,6 @@
       "priceHigh": 8500
     },
     {
-      "coinName": "第四套/第四版人民币1990年版50元",
-      "slug": "3175c1dc",
-      "saleCount": 10,
-      "keywords": "币,1990年,第四,四套,套第,四版,版人,人民,民币,币年,年版,版元,元二,二枚",
-      "latestPrice": 400,
-      "latestDate": "2026-08-08 19:14:20",
-      "priceLow": 140,
-      "priceHigh": 1740
-    },
-    {
       "coinName": "第三版人民币5角平版水印",
       "slug": "190f5354",
       "saleCount": 10,
@@ -1962,6 +1952,16 @@
       "latestDate": "2026-08-03 21:17:15",
       "priceLow": 360,
       "priceHigh": 800
+    },
+    {
+      "coinName": "第四套/第四版人民币1990年版50元",
+      "slug": "3175c1dc",
+      "saleCount": 8,
+      "keywords": "币,1990年,第四,四套,套第,四版,版人,人民,民币,币年,年版,版元,元二,二枚",
+      "latestPrice": 400,
+      "latestDate": "2026-08-08 19:14:20",
+      "priceLow": 140,
+      "priceHigh": 1740
     },
     {
       "coinName": "1980年中国硬币伍分",
@@ -3404,16 +3404,6 @@
       "priceHigh": 4850
     },
     {
-      "coinName": "1933年16.66克银币",
-      "slug": "43dc8f8c",
-      "saleCount": 6,
-      "keywords": "银,币,1933年,16.66克,年墨,墨西,西哥,哥克,克银,银币,外国/特区,鹰洋,哥鹰,洋克",
-      "latestPrice": 520,
-      "latestDate": "2026-07-31 19:55:05",
-      "priceLow": 360,
-      "priceHigh": 520
-    },
-    {
       "coinName": "2025年15克精制金币",
       "slug": "47cce5f9",
       "saleCount": 6,
@@ -4282,6 +4272,16 @@
       "latestDate": "2026-05-12 13:18:37",
       "priceLow": 620,
       "priceHigh": 1200
+    },
+    {
+      "coinName": "1933年16.66克银币",
+      "slug": "43dc8f8c",
+      "saleCount": 5,
+      "keywords": "银,币,1933年,16.66克,年墨,墨西,西哥,哥克,克银,银币,外国/特区,鹰洋,哥鹰,洋克",
+      "latestPrice": 520,
+      "latestDate": "2026-07-31 19:55:05",
+      "priceLow": 360,
+      "priceHigh": 520
     },
     {
       "coinName": "2025年生肖15克精制铂金币",
@@ -15334,16 +15334,6 @@
       "priceHigh": 690
     },
     {
-      "coinName": "2018年生肖银币",
-      "slug": "2ceb6830",
-      "saleCount": 1,
-      "keywords": "银,币,2018年,生肖,年大,大西,西洋,洋银,银行,行中,中国,国银,行戊,戊戌,戌狗,狗年,年生,肖澳,澳门,门币,币拾,拾圆,圆各,各一,一枚,枚共,共二,二枚,枚豹,豹子,子号,外国/特区",
-      "latestPrice": 330,
-      "latestDate": "2026-06-27 18:47:10",
-      "priceLow": 330,
-      "priceHigh": 330
-    },
-    {
       "coinName": "2022年生肖银币",
       "slug": "6be6b12b",
       "saleCount": 1,
@@ -16292,16 +16282,6 @@
       "latestDate": "2026-08-04 22:21:45",
       "priceLow": 170,
       "priceHigh": 170
-    },
-    {
-      "coinName": "2019年生肖银币",
-      "slug": "2f4090d1",
-      "saleCount": 1,
-      "keywords": "银,币,2019年,生肖,年大,大西,西洋,洋银,银行,行中,中国,国银,行己,己亥,亥猪,猪年,年生,肖澳,澳门,门币,币拾,拾圆,圆各,各一,一枚,枚共,共二,二枚,枚豹,豹子,子号,外国/特区",
-      "latestPrice": 260,
-      "latestDate": "2026-06-27 18:47:55",
-      "priceLow": 260,
-      "priceHigh": 260
     },
     {
       "coinName": "民国三十三年中央储备银行壹萬圆",
@@ -21974,16 +21954,6 @@
       "priceHigh": 2300
     },
     {
-      "coinName": "1993年34.56克银币",
-      "slug": "5d7a192f",
-      "saleCount": 1,
-      "keywords": "银,币,1993年,34.56克,年俄,俄罗,罗斯,斯芭,芭蕾,蕾舞,舞克,克银,银币,外国/特区",
-      "latestPrice": 1120,
-      "latestDate": "2026-06-26 20:30:35",
-      "priceLow": 1120,
-      "priceHigh": 1120
-    },
-    {
       "coinName": "2024年生肖150克精制金币",
       "slug": "14016123",
       "saleCount": 1,
@@ -24094,16 +24064,6 @@
       "priceHigh": 940
     },
     {
-      "coinName": "2012年31.39克彩色银币",
-      "slug": "309b7a19",
-      "saleCount": 1,
-      "keywords": "银,币,2012年,31.39克,年加,加拿,拿大,大潜,潜鸟,鸟发,发行,行周,周年,年克,克彩,彩色,色银,银币,外国/特区",
-      "latestPrice": 890,
-      "latestDate": "2026-06-26 20:38:55",
-      "priceLow": 890,
-      "priceHigh": 890
-    },
-    {
       "coinName": "2008年14.14克银币",
       "slug": "3b840643",
       "saleCount": 1,
@@ -24142,16 +24102,6 @@
       "latestDate": "2026-07-24 21:05:05",
       "priceLow": 1480,
       "priceHigh": 1480
-    },
-    {
-      "coinName": "2015年20克金银币",
-      "slug": "59bfb2d6",
-      "saleCount": 1,
-      "keywords": "金,银,币,2015年,20克,年基,基里,里巴,巴斯,斯红,红鼻,鼻子,子驯,驯鹿,鹿鲁,鲁道,道夫,夫镶,镶嵌,嵌红,红水,水晶,晶克,克镀,镀金,金银,银币",
-      "latestPrice": 1400,
-      "latestDate": "2026-06-26 20:32:15",
-      "priceLow": 1400,
-      "priceHigh": 1400
     },
     {
       "coinName": "2016年31.1克银币",
@@ -24412,16 +24362,6 @@
       "latestDate": "2026-06-19 20:31:25",
       "priceLow": 610,
       "priceHigh": 610
-    },
-    {
-      "coinName": "2015年15.552克金银币",
-      "slug": "5af07724",
-      "saleCount": 1,
-      "keywords": "金,银,币,2015年,2盎司,年蒙,蒙古,古自,自然,然系,系列,列猎,猎隼,隼镂,镂空,空盎,盎司,司镀,镀金,金银,银币",
-      "latestPrice": 500,
-      "latestDate": "2026-06-26 20:38:05",
-      "priceLow": 500,
-      "priceHigh": 500
     },
     {
       "coinName": "2008年25.5克银币",

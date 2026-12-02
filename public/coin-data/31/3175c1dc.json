@@ -1,12 +1,12 @@
 {
   "coinName": "第四套/第四版人民币1990年版50元",
   "slug": "3175c1dc",
-  "saleCount": 10,
+  "saleCount": 8,
   "keywords": "币,1990年,第四,四套,套第,四版,版人,人民,民币,币年,年版,版元,元二,二枚",
   "priceStats": {
     "low": 140,
     "high": 1740,
-    "avg": 389,
+    "avg": 431,
     "latest": 400
   },
   "records": [
@@ -142,40 +142,6 @@
       "priceWithFee": 151.2,
       "transactedAt": "2026-07-04 19:00:25",
       "productCode": "872397001",
-      "verificationStatus": "official_pending",
-      "saleStatus": "已售",
-      "keywords": "币,1990年,第四,四套,套第,四版,版人,人民,民币,币年,年版,版元"
-    },
-    {
-      "coinName": "第四套/第四版人民币1990年版50元",
-      "normalizedBoxCode": "2151851024",
-      "displayBoxCode": "2151851-024",
-      "gradingCompany": "NGC",
-      "grade": "待复核",
-      "platform": "赵涌在线",
-      "detailUrl": "https://zhaoonline.com/disibanrenminbi/10355289.shtml",
-      "officialCertUrl": "https://www.ngccoin.com/certlookup/2151851-024/",
-      "price": 140,
-      "priceWithFee": 151.2,
-      "transactedAt": "2026-06-27 18:49:55",
-      "productCode": "869682040",
-      "verificationStatus": "official_pending",
-      "saleStatus": "已售",
-      "keywords": "币,1990年,第四,四套,套第,四版,版人,人民,民币,币年,年版,版元"
-    },
-    {
-      "coinName": "第四套/第四版人民币1990年版50元",
-      "normalizedBoxCode": "1775537005",
-      "displayBoxCode": "1775537-005",
-      "gradingCompany": "NGC",
-      "grade": "待复核",
-      "platform": "赵涌在线",
-      "detailUrl": "https://zhaoonline.com/disibanrenminbi/10355254.shtml",
-      "officialCertUrl": "https://www.ngccoin.com/certlookup/1775537-005/",
-      "price": 300,
-      "priceWithFee": 324,
-      "transactedAt": "2026-06-27 18:49:10",
-      "productCode": "869682005",
       "verificationStatus": "official_pending",
       "saleStatus": "已售",
       "keywords": "币,1990年,第四,四套,套第,四版,版人,人民,民币,币年,年版,版元"

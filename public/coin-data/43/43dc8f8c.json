@@ -1,12 +1,12 @@
 {
   "coinName": "1933年16.66克银币",
   "slug": "43dc8f8c",
-  "saleCount": 6,
+  "saleCount": 5,
   "keywords": "银,币,1933年,16.66克,年墨,墨西,西哥,哥克,克银,银币,外国/特区,鹰洋,哥鹰,洋克",
   "priceStats": {
     "low": 360,
     "high": 520,
-    "avg": 438,
+    "avg": 450,
     "latest": 520
   },
   "records": [
@@ -77,23 +77,6 @@
       "verificationStatus": "official_pending",
       "saleStatus": "已售",
       "keywords": "银,币,1933年,16.66克,鹰洋,年墨,墨西,西哥,哥鹰,洋克,克银,银币,外国/特区"
-    },
-    {
-      "coinName": "1933年墨西哥16.66克银币",
-      "normalizedBoxCode": "8604633034",
-      "displayBoxCode": "8604633-034",
-      "gradingCompany": "NGC",
-      "grade": "MS66",
-      "platform": "赵涌在线",
-      "detailUrl": "https://zhaoonline.com/wgjsbizhang/10358563.shtml",
-      "officialCertUrl": "https://www.ngccoin.com/certlookup/8604633-034/66/",
-      "price": 380,
-      "priceWithFee": 402.8,
-      "transactedAt": "2026-06-26 20:46:25",
-      "productCode": "869944005",
-      "verificationStatus": "official_pending",
-      "saleStatus": "已售",
-      "keywords": "银,币,1933年,16.66克,年墨,墨西,西哥,哥克,克银,银币,外国/特区"
     },
     {
       "coinName": "1933年墨西哥16.66克银币",

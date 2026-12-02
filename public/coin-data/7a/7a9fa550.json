@@ -1,12 +1,12 @@
 {
   "coinName": "第四套/第四版人民币1990年版1元",
   "slug": "7a9fa550",
-  "saleCount": 52,
+  "saleCount": 51,
   "keywords": "币,1990年,第四,四套,套第,四版,版人,人民,民币,币年,年版,版元",
   "priceStats": {
     "low": 20,
     "high": 1540,
-    "avg": 194,
+    "avg": 195,
     "latest": 30
   },
   "records": [
@@ -873,23 +873,6 @@
       "priceWithFee": 172.8,
       "transactedAt": "2026-06-27 19:19:40",
       "productCode": "869257010",
-      "verificationStatus": "official_pending",
-      "saleStatus": "已售",
-      "keywords": "币,1990年,第四,四套,套第,四版,版人,人民,民币,币年,年版,版元"
-    },
-    {
-      "coinName": "第四套/第四版人民币1990年版1元",
-      "normalizedBoxCode": "1016053938",
-      "displayBoxCode": "1016053-938",
-      "gradingCompany": "NGC",
-      "grade": "待复核",
-      "platform": "赵涌在线",
-      "detailUrl": "https://zhaoonline.com/disibanrenminbi/10354856.shtml",
-      "officialCertUrl": "https://www.ngccoin.com/certlookup/1016053-938/",
-      "price": 130,
-      "priceWithFee": 140.4,
-      "transactedAt": "2026-06-27 18:37:10",
-      "productCode": "869257009",
       "verificationStatus": "official_pending",
       "saleStatus": "已售",
       "keywords": "币,1990年,第四,四套,套第,四版,版人,人民,民币,币年,年版,版元"

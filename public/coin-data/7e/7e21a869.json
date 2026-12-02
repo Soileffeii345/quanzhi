@@ -1,12 +1,12 @@
 {
   "coinName": "2025年生肖",
   "slug": "7e21a869",
-  "saleCount": 166,
+  "saleCount": 165,
   "keywords": "钞,2025年,生肖,年蛇,蛇年,年生,肖纪,纪念,念钞,钞元,元二,二枚,元连,连号,号十,十枚,号二,元三,三枚,元四,四枚,币,年乙,乙巳,巳蛇,肖流,流通,通纪,念币,币二",
   "priceStats": {
     "low": 30,
     "high": 1240,
-    "avg": 187,
+    "avg": 186,
     "latest": 320
   },
   "records": [
@@ -2763,23 +2763,6 @@
       "verificationStatus": "official_pending",
       "saleStatus": "已售",
       "keywords": "钞,2025年,生肖,年蛇,蛇年,年生,肖纪,纪念,念钞,钞元"
-    },
-    {
-      "coinName": "2025年蛇年生肖纪念钞20元二枚",
-      "normalizedBoxCode": "1060801526",
-      "displayBoxCode": "1060801-526",
-      "gradingCompany": "NGC",
-      "grade": "待复核",
-      "platform": "赵涌在线",
-      "detailUrl": "https://zhaoonline.com/liantichao-jinianchao/10351440.shtml",
-      "officialCertUrl": "https://www.ngccoin.com/certlookup/1060801-526/",
-      "price": 210,
-      "priceWithFee": 226.8,
-      "transactedAt": "2026-06-27 18:40:25",
-      "productCode": "869583005",
-      "verificationStatus": "official_pending",
-      "saleStatus": "已售",
-      "keywords": "钞,2025年,生肖,年蛇,蛇年,年生,肖纪,纪念,念钞,钞元,元二,二枚"
     },
     {
       "coinName": "2025年蛇年生肖纪念钞20元",

@@ -1,12 +1,12 @@
 {
   "coinName": "第四套/第四版人民币1980年版2元",
   "slug": "784a7cd0",
-  "saleCount": 20,
+  "saleCount": 18,
   "keywords": "币,1980年,第四,四套,套第,四版,版人,人民,民币,币年,年版,版元,元绿,绿钻,钻荧,荧光,光版,元十,十枚,枚绿,元连,连号,号枚,元二,二枚",
   "priceStats": {
     "low": 40,
     "high": 510,
-    "avg": 247,
+    "avg": 252,
     "latest": 310
   },
   "records": [
@@ -315,40 +315,6 @@
       "verificationStatus": "official_pending",
       "saleStatus": "已售",
       "keywords": "币,1980年,第四,四套,套第,四版,版人,人民,民币,币年,年版,版元"
-    },
-    {
-      "coinName": "第四套/第四版人民币1980年版2元",
-      "normalizedBoxCode": "2052709009",
-      "displayBoxCode": "2052709-009",
-      "gradingCompany": "NGC",
-      "grade": "待复核",
-      "platform": "赵涌在线",
-      "detailUrl": "https://zhaoonline.com/disibanrenminbi/10355274.shtml",
-      "officialCertUrl": "https://www.ngccoin.com/certlookup/2052709-009/",
-      "price": 240,
-      "priceWithFee": 259.2,
-      "transactedAt": "2026-06-27 18:49:40",
-      "productCode": "869682025",
-      "verificationStatus": "official_pending",
-      "saleStatus": "已售",
-      "keywords": "币,1980年,第四,四套,套第,四版,版人,人民,民币,币年,年版,版元"
-    },
-    {
-      "coinName": "第四套/第四版人民币1980年版2元(绿钻荧光版)",
-      "normalizedBoxCode": "2052690012",
-      "displayBoxCode": "2052690-012",
-      "gradingCompany": "NGC",
-      "grade": "待复核",
-      "platform": "赵涌在线",
-      "detailUrl": "https://zhaoonline.com/disibanrenminbi/10355269.shtml",
-      "officialCertUrl": "https://www.ngccoin.com/certlookup/2052690-012/",
-      "price": 150,
-      "priceWithFee": 162,
-      "transactedAt": "2026-06-27 18:49:25",
-      "productCode": "869682020",
-      "verificationStatus": "official_pending",
-      "saleStatus": "已售",
-      "keywords": "币,1980年,第四,四套,套第,四版,版人,人民,民币,币年,年版,版元,元绿,绿钻,钻荧,荧光,光版"
     }
   ]
 }
