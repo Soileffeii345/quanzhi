@@ -1,12 +1,12 @@
 {
   "coinName": "2024年龙钞",
   "slug": "7e1ca708",
-  "saleCount": 84,
+  "saleCount": 83,
   "keywords": "钞,2024年,年龙,龙钞,钞元,元连,连号,号十,十枚,元二,二枚,元三,三枚,号三",
   "priceStats": {
-    "low": 110,
+    "low": 120,
     "high": 3200,
-    "avg": 373,
+    "avg": 376,
     "latest": 150
   },
   "records": [
@@ -1417,23 +1417,6 @@
       "priceWithFee": 2646,
       "transactedAt": "2026-06-27 19:14:55",
       "productCode": "871186012",
-      "verificationStatus": "official_pending",
-      "saleStatus": "已售",
-      "keywords": "钞,2024年,年龙,龙钞,钞元"
-    },
-    {
-      "coinName": "2024年龙钞20元",
-      "normalizedBoxCode": "1859998807",
-      "displayBoxCode": "1859998-807",
-      "gradingCompany": "NGC",
-      "grade": "待复核",
-      "platform": "赵涌在线",
-      "detailUrl": "https://zhaoonline.com/liantichao-jinianchao/10360107.shtml",
-      "officialCertUrl": "https://www.ngccoin.com/certlookup/1859998-807/",
-      "price": 110,
-      "priceWithFee": 118.8,
-      "transactedAt": "2026-06-27 18:59:55",
-      "productCode": "870374092",
       "verificationStatus": "official_pending",
       "saleStatus": "已售",
       "keywords": "钞,2024年,年龙,龙钞,钞元"

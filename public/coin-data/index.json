@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T20:48:40.548Z",
-  "totalCoins": 2757,
-  "totalSales": 9976,
+  "generatedAt": "2026-12-04T00:22:46.020Z",
+  "totalCoins": 2739,
+  "totalSales": 9954,
   "coins": [
     {
       "coinName": "2025年中国龙31.104克普制银币",
@@ -16,7 +16,7 @@
     {
       "coinName": "2026年生肖",
       "slug": "7e211c08",
-      "saleCount": 249,
+      "saleCount": 248,
       "keywords": "钞,2026年,生肖,年马,马年,年生,肖纪,纪念,念钞,钞元,币,年丙,丙午,午马,肖流,流通,通纪,念币,元连,连号,号十,十枚,号枚,元三,三枚,元四,四枚,号二,二枚,元二,币二,年甲,甲午",
       "latestPrice": 280,
       "latestDate": "2026-08-08 21:47:05",
@@ -66,11 +66,11 @@
     {
       "coinName": "2024年龙钞",
       "slug": "7e1ca708",
-      "saleCount": 84,
+      "saleCount": 83,
       "keywords": "钞,2024年,年龙,龙钞,钞元,元连,连号,号十,十枚,元二,二枚,元三,三枚,号三",
       "latestPrice": 150,
       "latestDate": "2026-08-08 21:45:35",
-      "priceLow": 110,
+      "priceLow": 120,
       "priceHigh": 3200
     },
     {
@@ -4054,16 +4054,6 @@
       "priceHigh": 2100
     },
     {
-      "coinName": "2020年31.104克银币",
-      "slug": "7ea8711a",
-      "saleCount": 5,
-      "keywords": "银,币,2020年,1盎司,年萨,萨摩,摩亚,亚贝,贝多,多芬,芬诞,诞辰,辰周,周年,年盎,盎司,司银,银币,年斐,斐济,济五,五福,福临,临门,门盎,济盎,司敦,敦煌,煌藏,藏经,经洞,洞银,年蒙,蒙古,古盎,司貉,貉高,高浮,浮雕,雕彩,彩银",
-      "latestPrice": 1020,
-      "latestDate": "2026-07-24 21:06:45",
-      "priceLow": 640,
-      "priceHigh": 1300
-    },
-    {
       "coinName": "1993年熊猫3.11克金币",
       "slug": "019df83c",
       "saleCount": 5,
@@ -5254,16 +5244,6 @@
       "priceHigh": 3100
     },
     {
-      "coinName": "2002年31.104克银币",
-      "slug": "2a2a3ea6",
-      "saleCount": 4,
-      "keywords": "银,币,2002年,1盎司,年朝,朝鲜,鲜奥,奥地,地利,利最,最后,后的,的先,先令,令盎,盎司,司银,银币,利先,令退,退市,市镶,镶嵌,嵌红,红玉,玉髓,髓盎,年盎,司端,端午,午节,节银,司乒,乒乓,乓球,球建,建队,队周,周年,年彩,彩银",
-      "latestPrice": 480,
-      "latestDate": "2026-07-10 20:34:15",
-      "priceLow": 480,
-      "priceHigh": 910
-    },
-    {
       "coinName": "2002年金币",
       "slug": "7e43ee31",
       "saleCount": 4,
@@ -5402,6 +5382,16 @@
       "latestDate": "2026-08-03 21:57:40",
       "priceLow": 460,
       "priceHigh": 1150
+    },
+    {
+      "coinName": "2020年31.104克银币",
+      "slug": "7ea8711a",
+      "saleCount": 4,
+      "keywords": "银,币,2020年,1盎司,年萨,萨摩,摩亚,亚贝,贝多,多芬,芬诞,诞辰,辰周,周年,年盎,盎司,司银,银币,年斐,斐济,济盎,司敦,敦煌,煌藏,藏经,经洞,洞银,年蒙,蒙古,古盎,司貉,貉高,高浮,浮雕,雕彩,彩银",
+      "latestPrice": 1020,
+      "latestDate": "2026-07-24 21:06:45",
+      "priceLow": 790,
+      "priceHigh": 1300
     },
     {
       "coinName": "2023年熊猫",
@@ -7222,6 +7212,16 @@
       "latestDate": "2026-08-03 20:17:40",
       "priceLow": 510,
       "priceHigh": 700
+    },
+    {
+      "coinName": "2002年31.104克银币",
+      "slug": "2a2a3ea6",
+      "saleCount": 3,
+      "keywords": "银,币,2002年,1盎司,年朝,朝鲜,鲜奥,奥地,地利,利最,最后,后的,的先,先令,令盎,盎司,司银,银币,年盎,司端,端午,午节,节银,司乒,乒乓,乓球,球建,建队,队周,周年,年彩,彩银",
+      "latestPrice": 480,
+      "latestDate": "2026-07-10 20:34:15",
+      "priceLow": 480,
+      "priceHigh": 780
     },
     {
       "coinName": "2020年生肖精制金银币",
@@ -18004,16 +18004,6 @@
       "priceHigh": 2900
     },
     {
-      "coinName": "明治四十五年日本26.96克银币",
-      "slug": "2a6c3876",
-      "saleCount": 1,
-      "keywords": "银,币,26.96克,明治,治四,四十,十五,五年,年日,日本,本克,克银,银币,外国/特区",
-      "latestPrice": 840,
-      "latestDate": "2026-06-26 19:39:45",
-      "priceLow": 840,
-      "priceHigh": 840
-    },
-    {
       "coinName": "2013年熊猫7.776克金币",
       "slug": "6fa1527a",
       "saleCount": 1,
@@ -20074,16 +20064,6 @@
       "priceHigh": 2600
     },
     {
-      "coinName": "明治十六年日本26.96克银币",
-      "slug": "57079c48",
-      "saleCount": 1,
-      "keywords": "银,币,26.96克,明治,治十,十六,六年,年日,日本,本克,克银,银币,外国/特区",
-      "latestPrice": 910,
-      "latestDate": "2026-06-26 19:38:55",
-      "priceLow": 910,
-      "priceHigh": 910
-    },
-    {
       "coinName": "1993年毛泽东15.552克精制金币",
       "slug": "67a3a51c",
       "saleCount": 1,
@@ -20372,16 +20352,6 @@
       "latestDate": "2026-09-26 21:42:10",
       "priceLow": 2050,
       "priceHigh": 2050
-    },
-    {
-      "coinName": "明治十七年日本26.96克银币",
-      "slug": "382acf1e",
-      "saleCount": 1,
-      "keywords": "银,币,26.96克,明治,治十,十七,七年,年日,日本,本克,克银,银币,外国/特区",
-      "latestPrice": 730,
-      "latestDate": "2026-06-26 20:03:55",
-      "priceLow": 730,
-      "priceHigh": 730
     },
     {
       "coinName": "2014年生肖15.552克金币",
@@ -21482,16 +21452,6 @@
       "latestDate": "2026-07-23 20:15:05",
       "priceLow": 22000,
       "priceHigh": 22000
-    },
-    {
-      "coinName": "毛主席异形像章",
-      "slug": "30e0e985",
-      "saleCount": 1,
-      "keywords": "章,毛主,主席,席异,异形,形像,像章",
-      "latestPrice": 200,
-      "latestDate": "2026-06-26 20:21:50",
-      "priceLow": 200,
-      "priceHigh": 200
     },
     {
       "coinName": "1989年熊猫15.552克金币",
@@ -24014,16 +23974,6 @@
       "priceHigh": 1660
     },
     {
-      "coinName": "2015年31.104克金币",
-      "slug": "14ccabfb",
-      "saleCount": 1,
-      "keywords": "金,银,币,2015年,1盎司,年纽,纽埃,埃招,招财,财金,金蟾,蟾镶,镶嵌,嵌水,水晶,晶立,立体,体彩,彩印,印盎,盎司,司镀,镀金,金银,银币",
-      "latestPrice": 1200,
-      "latestDate": "2026-06-26 20:23:55",
-      "priceLow": 1200,
-      "priceHigh": 1200
-    },
-    {
       "coinName": "2007年2盎司彩色银币",
       "slug": "3c6defac",
       "saleCount": 1,
@@ -24044,26 +23994,6 @@
       "priceHigh": 930
     },
     {
-      "coinName": "2009年31.1克金银币",
-      "slug": "185ab9e6",
-      "saleCount": 1,
-      "keywords": "金,银,币,2009年,31.1克,年哈,哈萨,萨克,克斯,斯坦,坦老,老虎,虎镶,镶嵌,嵌钻,钻石,石克,克镀,镀金,金银,银币",
-      "latestPrice": 910,
-      "latestDate": "2026-06-26 20:22:15",
-      "priceLow": 910,
-      "priceHigh": 910
-    },
-    {
-      "coinName": "2018年31.104克彩色银币",
-      "slug": "588022c8",
-      "saleCount": 1,
-      "keywords": "银,币,2018年,1盎司,年帕,帕劳,劳爱,爱之,之夏,夏嬉,嬉皮,皮和,和平,平符,符号,号盎,盎司,司彩,彩色,色银,银币",
-      "latestPrice": 940,
-      "latestDate": "2026-06-26 20:23:05",
-      "priceLow": 940,
-      "priceHigh": 940
-    },
-    {
       "coinName": "2008年14.14克银币",
       "slug": "3b840643",
       "saleCount": 1,
@@ -24072,26 +24002,6 @@
       "latestDate": "2026-07-10 20:07:35",
       "priceLow": 530,
       "priceHigh": 530
-    },
-    {
-      "coinName": "2006年25克彩色银币",
-      "slug": "0e1990bb",
-      "saleCount": 1,
-      "keywords": "银,币,2006年,25克,年帕,帕劳,劳火,火山,山镶,镶嵌,嵌天,天然,然矿,矿石,石克,克彩,彩色,色银,银币",
-      "latestPrice": 560,
-      "latestDate": "2026-06-26 20:15:35",
-      "priceLow": 560,
-      "priceHigh": 560
-    },
-    {
-      "coinName": "2014年14.14克金银币",
-      "slug": "6f75cceb",
-      "saleCount": 1,
-      "keywords": "金,银,币,2014年,14.14克,年纽,纽埃,埃扫,扫烟,烟囱,囱工,工人,人镶,镶嵌,嵌幸,幸运,运符,符克,克镀,镀金,金银,银币",
-      "latestPrice": 460,
-      "latestDate": "2026-06-26 19:56:25",
-      "priceLow": 460,
-      "priceHigh": 460
     },
     {
       "coinName": "2017年31.1克彩色银币",
@@ -24114,16 +24024,6 @@
       "priceHigh": 1060
     },
     {
-      "coinName": "2012年生肖31.1克银币",
-      "slug": "3dceeca8",
-      "saleCount": 1,
-      "keywords": "银,币,2012年,31.1克,生肖,年哈,哈萨,萨克,克斯,斯坦,坦东,东方,方生,肖龙,龙年,年八,八角,角形,形克,克银,银币",
-      "latestPrice": 710,
-      "latestDate": "2026-06-26 19:55:35",
-      "priceLow": 710,
-      "priceHigh": 710
-    },
-    {
       "coinName": "2012年20克银币",
       "slug": "711f08c2",
       "saleCount": 1,
@@ -24132,16 +24032,6 @@
       "latestDate": "2026-06-19 20:32:05",
       "priceLow": 1100,
       "priceHigh": 1100
-    },
-    {
-      "coinName": "2018年航天31.104克彩色银币",
-      "slug": "04f6c585",
-      "saleCount": 1,
-      "keywords": "银,币,2018年,1盎司,年纽,纽埃,埃航,航天,天飞,飞机,机镶,镶嵌,嵌太,太空,空飞,飞船,船隔,隔热,热片,片盎,盎司,司彩,彩色,色银,银币",
-      "latestPrice": 950,
-      "latestDate": "2026-06-26 20:14:45",
-      "priceLow": 950,
-      "priceHigh": 950
     },
     {
       "coinName": "2018年2盎司金银币",
@@ -24162,16 +24052,6 @@
       "latestDate": "2026-06-19 21:00:45",
       "priceLow": 810,
       "priceHigh": 810
-    },
-    {
-      "coinName": "2020年2盎司银币",
-      "slug": "04831fec",
-      "saleCount": 1,
-      "keywords": "银,币,2020年,2盎司,年澳,澳大,大利,利亚,亚二,二战,战胜,胜利,利周,周年,年盎,盎司,司银,银币,外国/特区",
-      "latestPrice": 1420,
-      "latestDate": "2026-06-26 20:20:35",
-      "priceLow": 1420,
-      "priceHigh": 1420
     },
     {
       "coinName": "2013年155.5克银币",
@@ -24294,16 +24174,6 @@
       "priceHigh": 530
     },
     {
-      "coinName": "2014年31.39克彩色银币",
-      "slug": "6d7dcb25",
-      "saleCount": 1,
-      "keywords": "银,币,2014年,31.39克,年加,加拿,拿大,大五,五大,大湖,湖系,系列,列伊,伊利,利湖,湖镶,镶嵌,嵌珐,珐琅,琅克,克彩,彩色,色银,银币,外国/特区",
-      "latestPrice": 760,
-      "latestDate": "2026-06-26 19:57:15",
-      "priceLow": 760,
-      "priceHigh": 760
-    },
-    {
       "coinName": "1992年25.175克金币",
       "slug": "5126aa63",
       "saleCount": 1,
@@ -24312,16 +24182,6 @@
       "latestDate": "2026-06-19 20:26:05",
       "priceLow": 530,
       "priceHigh": 530
-    },
-    {
-      "coinName": "2001年33.15克金币",
-      "slug": "33bb9373",
-      "saleCount": 1,
-      "keywords": "金,银,币,2001年,33.15克,年澳,澳大,大利,利亚,亚千,千禧,禧年,年系,系列,列未,未来,来克,克三,三色,色双,双金,金属,属镀,镀金,金银,银币,外国/特区",
-      "latestPrice": 1520,
-      "latestDate": "2026-06-26 20:13:55",
-      "priceLow": 1520,
-      "priceHigh": 1520
     },
     {
       "coinName": "1990年22.2克银币",
@@ -24362,16 +24222,6 @@
       "latestDate": "2026-06-19 20:31:25",
       "priceLow": 610,
       "priceHigh": 610
-    },
-    {
-      "coinName": "2008年25.5克银币",
-      "slug": "15f3dff1",
-      "saleCount": 1,
-      "keywords": "银,币,2008年,25.5克,年芬,芬兰,兰国,国旗,旗诞,诞生,生周,周年,年克,克银,银币",
-      "latestPrice": 700,
-      "latestDate": "2026-06-26 20:31:25",
-      "priceLow": 700,
-      "priceHigh": 700
     },
     {
       "coinName": "1998年25.175克银币",
@@ -24434,26 +24284,6 @@
       "priceHigh": 490
     },
     {
-      "coinName": "2011年28.28克银币",
-      "slug": "4dcdc901",
-      "saleCount": 1,
-      "keywords": "银,币,2011年,28.28克,年吉,吉尔,尔吉,吉斯,斯斯,斯坦,坦历,历史,史事,事件,件波,波别,别达,达峰,峰克,克银,银币",
-      "latestPrice": 830,
-      "latestDate": "2026-06-26 20:17:15",
-      "priceLow": 830,
-      "priceHigh": 830
-    },
-    {
-      "coinName": "2011年28.28克彩色银币",
-      "slug": "244ac2c4",
-      "saleCount": 1,
-      "keywords": "银,币,2011年,28.28克,年吉,吉尔,尔吉,吉斯,斯斯,斯坦,坦独,独立,立主,主权,权纪,纪念,念克,克彩,彩色,色银,银币",
-      "latestPrice": 1040,
-      "latestDate": "2026-06-26 20:24:45",
-      "priceLow": 1040,
-      "priceHigh": 1040
-    },
-    {
       "coinName": "2013年28.28克彩色银币",
       "slug": "3d9bf7fe",
       "saleCount": 1,
@@ -24482,16 +24312,6 @@
       "latestDate": "2026-07-24 20:10:55",
       "priceLow": 910,
       "priceHigh": 910
-    },
-    {
-      "coinName": "1990年冬奥22.2克银币",
-      "slug": "13dcc47d",
-      "saleCount": 1,
-      "keywords": "银,币,1990年,22.2克,奥运,年法,法国,国阿,阿尔,尔贝,贝维,维尔,尔冬,冬奥,奥会,会雪,雪车,车克,克银,银币,外国/特区",
-      "latestPrice": 570,
-      "latestDate": "2026-06-26 20:19:45",
-      "priceLow": 570,
-      "priceHigh": 570
     },
     {
       "coinName": "1993年20克银币",

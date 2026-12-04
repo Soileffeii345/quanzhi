@@ -1,12 +1,12 @@
 {
   "coinName": "2020年31.104克银币",
   "slug": "7ea8711a",
-  "saleCount": 5,
-  "keywords": "银,币,2020年,1盎司,年萨,萨摩,摩亚,亚贝,贝多,多芬,芬诞,诞辰,辰周,周年,年盎,盎司,司银,银币,年斐,斐济,济五,五福,福临,临门,门盎,济盎,司敦,敦煌,煌藏,藏经,经洞,洞银,年蒙,蒙古,古盎,司貉,貉高,高浮,浮雕,雕彩,彩银",
+  "saleCount": 4,
+  "keywords": "银,币,2020年,1盎司,年萨,萨摩,摩亚,亚贝,贝多,多芬,芬诞,诞辰,辰周,周年,年盎,盎司,司银,银币,年斐,斐济,济盎,司敦,敦煌,煌藏,藏经,经洞,洞银,年蒙,蒙古,古盎,司貉,貉高,高浮,浮雕,雕彩,彩银",
   "priceStats": {
-    "low": 640,
+    "low": 790,
     "high": 1300,
-    "avg": 944,
+    "avg": 1020,
     "latest": 1020
   },
   "records": [
@@ -26,23 +26,6 @@
       "verificationStatus": "official_pending",
       "saleStatus": "已售",
       "keywords": "银,币,2020年,1盎司,年萨,萨摩,摩亚,亚贝,贝多,多芬,芬诞,诞辰,辰周,周年,年盎,盎司,司银,银币"
-    },
-    {
-      "coinName": "2020年斐济五福临门1盎司银币",
-      "normalizedBoxCode": "8504636026",
-      "displayBoxCode": "8504636-026",
-      "gradingCompany": "NGC",
-      "grade": "MS 69",
-      "platform": "赵涌在线",
-      "detailUrl": "https://zhaoonline.com/wgjsbizhang/10365713.shtml",
-      "officialCertUrl": "https://www.ngccoin.com/certlookup/8504636-026/69/",
-      "price": 640,
-      "priceWithFee": 678.4,
-      "transactedAt": "2026-06-26 20:16:25",
-      "productCode": "870452019",
-      "verificationStatus": "official_pending",
-      "saleStatus": "已售",
-      "keywords": "银,币,2020年,1盎司,年斐,斐济,济五,五福,福临,临门,门盎,盎司,司银,银币"
     },
     {
       "coinName": "2020年斐济1盎司敦煌藏经洞银币",
