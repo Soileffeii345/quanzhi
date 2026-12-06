@@ -1,12 +1,12 @@
 {
   "coinName": "1995年27克精制银币",
   "slug": "350ad590",
-  "saleCount": 5,
+  "saleCount": 4,
   "keywords": "银,币,1995年,27克,年中,中国,国古,古代,代航,航海,海船,船克,克精,精制,制银,银币,币二,二枚,枚一,一套,评级,古典,典文,文学,学名,名著,著三,三国,国演,演义,义第,第组,组刘,刘备,备克,年徐,徐悲,悲鸿,鸿诞,诞辰,辰周,周年,年猫,猫克,年联,联合,合国,国成,成立,立周,年克",
   "priceStats": {
     "low": 530,
-    "high": 3600,
-    "avg": 2032,
+    "high": 3450,
+    "avg": 1640,
     "latest": 3450
   },
   "records": [
@@ -77,23 +77,6 @@
       "verificationStatus": "official_pending",
       "saleStatus": "已售",
       "keywords": "银,币,1995年,27克,年联,联合,合国,国成,成立,立周,周年,年克,克精,精制,制银,银币,评级"
-    },
-    {
-      "coinName": "1995年徐悲鸿诞辰100周年27克精制银币二枚一套",
-      "normalizedBoxCode": "8652868042",
-      "displayBoxCode": "8652868-042",
-      "gradingCompany": "NGC",
-      "grade": "PF 69 ULTRA CAMEO",
-      "platform": "赵涌在线",
-      "detailUrl": "https://zhaoonline.com/jinianxilie-yin/10362465.shtml",
-      "officialCertUrl": "https://www.ngccoin.com/certlookup/8652868-042/69/",
-      "price": 3600,
-      "priceWithFee": 3726,
-      "transactedAt": "2026-06-25 19:55:35",
-      "productCode": "869605002",
-      "verificationStatus": "official_pending",
-      "saleStatus": "已售",
-      "keywords": "银,币,1995年,27克,年徐,徐悲,悲鸿,鸿诞,诞辰,辰周,周年,年克,克精,精制,制银,银币,币二,二枚,枚一,一套,评级"
     }
   ]
 }

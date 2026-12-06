@@ -1,12 +1,12 @@
 {
   "coinName": "2002年银币",
   "slug": "7e43866c",
-  "saleCount": 8,
-  "keywords": "银,币,2002年,年香,香港,港上,上海,海汇,汇丰,丰银,银行,行港,港币,币伍,伍拾,拾元,外国/特区,港渣,渣打,打银,行贰,贰拾,拾圆,行壹,壹仟,仟圆,年边,边红,红楼,楼梦,梦第,第组,组熙,熙凤,凤弄,弄权,权彩,彩银,银币,组宝,宝钗,钗扑,扑蝶,蝶彩,币低,低年,年版,组惜,惜春,春作,作画,画彩",
+  "saleCount": 7,
+  "keywords": "银,币,2002年,年香,香港,港上,上海,海汇,汇丰,丰银,银行,行港,港币,币伍,伍拾,拾元,外国/特区,港渣,渣打,打银,行贰,贰拾,拾圆,年边,边红,红楼,楼梦,梦第,第组,组熙,熙凤,凤弄,弄权,权彩,彩银,银币,组宝,宝钗,钗扑,扑蝶,蝶彩,币低,低年,年版,组惜,惜春,春作,作画,画彩",
   "priceStats": {
     "low": 100,
-    "high": 1540,
-    "avg": 648,
+    "high": 860,
+    "avg": 520,
     "latest": 200
   },
   "records": [
@@ -43,23 +43,6 @@
       "verificationStatus": "official_pending",
       "saleStatus": "已售",
       "keywords": "银,2002年,年香,香港,港渣,渣打,打银,银行,行贰,贰拾,拾圆,外国/特区"
-    },
-    {
-      "coinName": "2002年香港渣打银行壹仟圆",
-      "normalizedBoxCode": "2145220054",
-      "displayBoxCode": "2145220-054",
-      "gradingCompany": "NGC",
-      "grade": "待复核",
-      "platform": "赵涌在线",
-      "detailUrl": "https://zhaoonline.com/liantichao-jinianchao/10368260.shtml",
-      "officialCertUrl": "https://www.ngccoin.com/certlookup/2145220-054/",
-      "price": 1540,
-      "priceWithFee": 1663.2,
-      "transactedAt": "2026-06-27 19:13:25",
-      "productCode": "871302005",
-      "verificationStatus": "official_pending",
-      "saleStatus": "已售",
-      "keywords": "银,2002年,年香,香港,港渣,渣打,打银,银行,行壹,壹仟,仟圆,外国/特区"
     },
     {
       "coinName": "2002年8边红楼梦第2组熙凤弄权彩银币",

@@ -1,12 +1,12 @@
 {
   "coinName": "1997年15.552克精制金币",
   "slug": "2996558c",
-  "saleCount": 9,
+  "saleCount": 7,
   "keywords": "金,币,1997年,2盎司,年中,中国,国近,近代,代名,名画,画飞,飞禽,禽企,企鹅,鹅盎,盎司,司十,十二,二边,边形,形精,精制,制金,金币,评级,国古,古典,典文,文学,学名,名著,著三,三国,国演,演义,义第,第组,组赤,赤壁,壁之,之战,战盎,司精,代国,国画,画大,大师,师齐,齐白,白石,石松,松鼠,鼠葡,葡萄,萄盎,司长,长方,方形",
   "priceStats": {
     "low": 13200,
     "high": 40500,
-    "avg": 21567,
+    "avg": 19871,
     "latest": 13400
   },
   "records": [
@@ -125,40 +125,6 @@
       "priceWithFee": 20079,
       "transactedAt": "2026-07-02 20:43:30",
       "productCode": "872403001",
-      "verificationStatus": "official_pending",
-      "saleStatus": "已售",
-      "keywords": "金,币,1997年,2盎司,年中,中国,国古,古典,典文,文学,学名,名著,著三,三国,国演,演义,义第,第组,组赤,赤壁,壁之,之战,战盎,盎司,司精,精制,制金,金币,评级"
-    },
-    {
-      "coinName": "1997年中国近代国画大师齐白石-松鼠葡萄1/2盎司长方形精制金币",
-      "normalizedBoxCode": "6720808005",
-      "displayBoxCode": "6720808-005",
-      "gradingCompany": "NGC",
-      "grade": "PF69 ULTRA CAMEO",
-      "platform": "赵涌在线",
-      "detailUrl": "https://zhaoonline.com/jinianxilie-jin/10359971.shtml",
-      "officialCertUrl": "https://www.ngccoin.com/certlookup/6720808-005/69/",
-      "price": 31500,
-      "priceWithFee": 32602.5,
-      "transactedAt": "2026-06-25 21:19:05",
-      "productCode": "869596002",
-      "verificationStatus": "official_pending",
-      "saleStatus": "已售",
-      "keywords": "金,币,1997年,2盎司,年中,中国,国近,近代,代国,国画,画大,大师,师齐,齐白,白石,石松,松鼠,鼠葡,葡萄,萄盎,盎司,司长,长方,方形,形精,精制,制金,金币,评级"
-    },
-    {
-      "coinName": "1997年中国古典文学名著《三国演义》第（3）组-赤壁之战1/2盎司精制金币",
-      "normalizedBoxCode": "0180861003",
-      "displayBoxCode": "0180861-003",
-      "gradingCompany": "NGC",
-      "grade": "PF 69 ULTRA CAMEO",
-      "platform": "赵涌在线",
-      "detailUrl": "https://zhaoonline.com/jinianxilie-jin/10359977.shtml",
-      "officialCertUrl": "https://www.ngccoin.com/certlookup/0180861-003/69/",
-      "price": 23500,
-      "priceWithFee": 24322.5,
-      "transactedAt": "2026-06-25 20:53:05",
-      "productCode": "869596008",
       "verificationStatus": "official_pending",
       "saleStatus": "已售",
       "keywords": "金,币,1997年,2盎司,年中,中国,国古,古典,典文,文学,学名,名著,著三,三国,国演,演义,义第,第组,组赤,赤壁,壁之,之战,战盎,盎司,司精,精制,制金,金币,评级"

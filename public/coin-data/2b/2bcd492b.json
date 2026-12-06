@@ -1,12 +1,12 @@
 {
   "coinName": "1999年生肖15.552克精制金币",
   "slug": "2bcd492b",
-  "saleCount": 3,
+  "saleCount": 2,
   "keywords": "金,币,1999年,2盎司,生肖,年己,己卯,卯兔,兔年,年生,肖盎,盎司,司梅,梅花,花形,形精,精制,制金,金币,评级",
   "priceStats": {
     "low": 17200,
-    "high": 18400,
-    "avg": 17667,
+    "high": 17400,
+    "avg": 17300,
     "latest": 17400
   },
   "records": [
@@ -40,23 +40,6 @@
       "priceWithFee": 17802,
       "transactedAt": "2026-07-09 21:10:05",
       "productCode": "873713001",
-      "verificationStatus": "official_pending",
-      "saleStatus": "已售",
-      "keywords": "金,币,1999年,2盎司,生肖,年己,己卯,卯兔,兔年,年生,肖盎,盎司,司梅,梅花,花形,形精,精制,制金,金币,评级"
-    },
-    {
-      "coinName": "1999年己卯兔年生肖1/2盎司梅花形精制金币",
-      "normalizedBoxCode": "6723336049",
-      "displayBoxCode": "6723336-049",
-      "gradingCompany": "NGC",
-      "grade": "PF69 ULTRA CAMEO",
-      "platform": "赵涌在线",
-      "detailUrl": "https://zhaoonline.com/shengxiaoxilie-jin/10359384.shtml",
-      "officialCertUrl": "https://www.ngccoin.com/certlookup/6723336-049/69/",
-      "price": 18400,
-      "priceWithFee": 19044,
-      "transactedAt": "2026-06-25 20:26:05",
-      "productCode": "869701002",
       "verificationStatus": "official_pending",
       "saleStatus": "已售",
       "keywords": "金,币,1999年,2盎司,生肖,年己,己卯,卯兔,兔年,年生,肖盎,盎司,司梅,梅花,花形,形精,精制,制金,金币,评级"

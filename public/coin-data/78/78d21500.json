@@ -1,12 +1,12 @@
 {
   "coinName": "1979年15.552克金币",
   "slug": "78d21500",
-  "saleCount": 4,
-  "keywords": "金,章,1979年,2盎司,年北,北京,京风,风景,景名,名胜,胜盎,盎司,司金,金章,章四,四枚,枚一,一套,年第,第四,四届,届全,全运,运会,会女,女子,子舞,舞剑,剑盎,胜北,北海,海白,白塔,塔盎,年盎,司第,第届,剑金",
+  "saleCount": 3,
+  "keywords": "金,章,1979年,2盎司,年北,北京,京风,风景,景名,名胜,胜盎,盎司,司金,金章,章四,四枚,枚一,一套,年第,第四,四届,届全,全运,运会,会女,女子,子舞,舞剑,剑盎,年盎,司第,第届,剑金",
   "priceStats": {
     "low": 14600,
     "high": 66000,
-    "avg": 29250,
+    "avg": 32333,
     "latest": 66000
   },
   "records": [
@@ -43,23 +43,6 @@
       "verificationStatus": "official_pending",
       "saleStatus": "已售",
       "keywords": "金,章,1979年,2盎司,年第,第四,四届,届全,全运,运会,会女,女子,子舞,舞剑,剑盎,盎司,司金,金章"
-    },
-    {
-      "coinName": "1979年北京风景名胜-北海白塔1/2盎司金章",
-      "normalizedBoxCode": "8503628034",
-      "displayBoxCode": "8503628-034",
-      "gradingCompany": "NGC",
-      "grade": "PF 69 CAMEO",
-      "platform": "赵涌在线",
-      "detailUrl": "https://zhaoonline.com/jinianxilie-jin/10359972.shtml",
-      "officialCertUrl": "https://www.ngccoin.com/certlookup/8503628-034/69/",
-      "price": 20000,
-      "priceWithFee": 20700,
-      "transactedAt": "2026-06-25 20:52:35",
-      "productCode": "869596003",
-      "verificationStatus": "official_pending",
-      "saleStatus": "已售",
-      "keywords": "金,章,1979年,2盎司,年北,北京,京风,风景,景名,名胜,胜北,北海,海白,白塔,塔盎,盎司,司金,金章"
     },
     {
       "coinName": "1979年1/2盎司第4届全运会女子舞剑金章(UC)",

@@ -1,12 +1,12 @@
 {
   "coinName": "第三版人民币5元",
   "slug": "0d15a046",
-  "saleCount": 40,
+  "saleCount": 38,
   "keywords": "币,第三,三版,版人,人民,民币,币元,元二,二枚,金,元金,金浅,浅版",
   "priceStats": {
     "low": 240,
     "high": 9200,
-    "avg": 994,
+    "avg": 915,
     "latest": 320
   },
   "records": [
@@ -635,40 +635,6 @@
       "priceWithFee": 388.8,
       "transactedAt": "2026-07-04 20:59:45",
       "productCode": "870329026",
-      "verificationStatus": "official_pending",
-      "saleStatus": "已售",
-      "keywords": "币,第三,三版,版人,人民,民币,币元"
-    },
-    {
-      "coinName": "第三版人民币5元",
-      "normalizedBoxCode": "2060885026",
-      "displayBoxCode": "2060885-026",
-      "gradingCompany": "NGC",
-      "grade": "待复核",
-      "platform": "赵涌在线",
-      "detailUrl": "https://zhaoonline.com/disanbanrenminbi/10358655.shtml",
-      "officialCertUrl": "https://www.ngccoin.com/certlookup/2060885-026/",
-      "price": 4450,
-      "priceWithFee": 4806,
-      "transactedAt": "2026-06-25 19:44:40",
-      "productCode": "870138002",
-      "verificationStatus": "official_pending",
-      "saleStatus": "已售",
-      "keywords": "币,第三,三版,版人,人民,民币,币元"
-    },
-    {
-      "coinName": "第三版人民币5元",
-      "normalizedBoxCode": "1937324060",
-      "displayBoxCode": "1937324-060",
-      "gradingCompany": "NGC",
-      "grade": "待复核",
-      "platform": "赵涌在线",
-      "detailUrl": "https://zhaoonline.com/disanbanrenminbi/10357428.shtml",
-      "officialCertUrl": "https://www.ngccoin.com/certlookup/1937324-060/",
-      "price": 560,
-      "priceWithFee": 604.8,
-      "transactedAt": "2026-06-25 19:43:40",
-      "productCode": "869948004",
       "verificationStatus": "official_pending",
       "saleStatus": "已售",
       "keywords": "币,第三,三版,版人,人民,民币,币元"

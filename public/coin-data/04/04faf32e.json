@@ -1,12 +1,12 @@
 {
   "coinName": "1995年31.104克精制银币",
   "slug": "04faf32e",
-  "saleCount": 4,
-  "keywords": "银,币,1995年,1盎司,年抗,抗日,日战,战争,争胜,胜利,利周,周年,年卢,卢沟,沟桥,桥盎,盎司,司精,精制,制银,银币,评级,年台,台湾,湾光,光复,复回,回归,归祖,祖国,国周,年中,中国,国地,地图,图盎,台北,北中,中山,山堂,堂盎,年盎,币二,二枚,枚一,一套",
+  "saleCount": 3,
+  "keywords": "银,币,1995年,1盎司,年抗,抗日,日战,战争,争胜,胜利,利周,周年,年卢,卢沟,沟桥,桥盎,盎司,司精,精制,制银,银币,评级,年台,台湾,湾光,光复,复回,回归,归祖,祖国,国周,年中,中国,国地,地图,图盎,台北,北中,中山,山堂,堂盎",
   "priceStats": {
     "low": 1820,
     "high": 3300,
-    "avg": 2668,
+    "avg": 2607,
     "latest": 1820
   },
   "records": [
@@ -60,23 +60,6 @@
       "verificationStatus": "official_pending",
       "saleStatus": "已售",
       "keywords": "银,币,1995年,1盎司,年台,台湾,湾光,光复,复回,回归,归祖,祖国,国周,周年,台北,北中,中山,山堂,堂盎,盎司,司精,精制,制银,银币,评级"
-    },
-    {
-      "coinName": "1995年抗日战争胜利50周年1盎司精制银币二枚一套",
-      "normalizedBoxCode": "8824709005",
-      "displayBoxCode": "8824709-005",
-      "gradingCompany": "NGC",
-      "grade": "PF 69 ULTRA CAMEO",
-      "platform": "赵涌在线",
-      "detailUrl": "https://zhaoonline.com/jinianxilie-yin/10356897.shtml",
-      "officialCertUrl": "https://www.ngccoin.com/certlookup/8824709-005/69/",
-      "price": 2850,
-      "priceWithFee": 2949.75,
-      "transactedAt": "2026-06-25 19:35:35",
-      "productCode": "869931002",
-      "verificationStatus": "official_pending",
-      "saleStatus": "已售",
-      "keywords": "银,币,1995年,1盎司,年抗,抗日,日战,战争,争胜,胜利,利周,周年,年盎,盎司,司精,精制,制银,银币,币二,二枚,枚一,一套,评级"
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "coinName": "1999年建国",
   "slug": "4a60612c",
-  "saleCount": 19,
+  "saleCount": 17,
   "keywords": "钞,1999年,重大事件,年建,建国,国周,周年,年纪,纪念,念钞,钞伍,伍拾,拾圆,钞元,年伍,圆纪",
   "priceStats": {
     "low": 170,
     "high": 720,
-    "avg": 408,
+    "avg": 428,
     "latest": 240
   },
   "records": [
@@ -261,40 +261,6 @@
       "priceWithFee": 572.4,
       "transactedAt": "2026-07-04 20:33:05",
       "productCode": "872395020",
-      "verificationStatus": "official_pending",
-      "saleStatus": "已售",
-      "keywords": "钞,1999年,重大事件,年建,建国,国周,周年,年纪,纪念,念钞,钞伍,伍拾,拾圆"
-    },
-    {
-      "coinName": "1999年建国50周年纪念钞伍拾圆",
-      "normalizedBoxCode": "7017176044",
-      "displayBoxCode": "7017176-044",
-      "gradingCompany": "NGC",
-      "grade": "待复核",
-      "platform": "赵涌在线",
-      "detailUrl": "https://zhaoonline.com/liantichao-jinianchao/10356551.shtml",
-      "officialCertUrl": "https://www.ngccoin.com/certlookup/7017176-044/",
-      "price": 280,
-      "priceWithFee": 302.4,
-      "transactedAt": "2026-06-27 19:30:25",
-      "productCode": "869687004",
-      "verificationStatus": "official_pending",
-      "saleStatus": "已售",
-      "keywords": "钞,1999年,重大事件,年建,建国,国周,周年,年纪,纪念,念钞,钞伍,伍拾,拾圆"
-    },
-    {
-      "coinName": "1999年建国50周年纪念钞伍拾圆",
-      "normalizedBoxCode": "6048403030",
-      "displayBoxCode": "6048403-030",
-      "gradingCompany": "NGC",
-      "grade": "待复核",
-      "platform": "赵涌在线",
-      "detailUrl": "https://zhaoonline.com/liantichao-jinianchao/10361432.shtml",
-      "officialCertUrl": "https://www.ngccoin.com/certlookup/6048403-030/",
-      "price": 190,
-      "priceWithFee": 205.2,
-      "transactedAt": "2026-06-27 19:04:55",
-      "productCode": "870263001",
       "verificationStatus": "official_pending",
       "saleStatus": "已售",
       "keywords": "钞,1999年,重大事件,年建,建国,国周,周年,年纪,纪念,念钞,钞伍,伍拾,拾圆"
