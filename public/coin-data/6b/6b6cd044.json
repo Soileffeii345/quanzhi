@@ -1,12 +1,12 @@
 {
   "coinName": "1983年长城币",
   "slug": "6b6cd044",
-  "saleCount": 34,
+  "saleCount": 31,
   "keywords": "币,1983年,年长,长城,城币,币壹,壹角,币贰,贰角,币伍,伍角,壹圆",
   "priceStats": {
     "low": 250,
     "high": 2400,
-    "avg": 604,
+    "avg": 557,
     "latest": 2150
   },
   "records": [
@@ -451,57 +451,6 @@
       "verificationStatus": "official_pending",
       "saleStatus": "已售",
       "keywords": "币,1983年,年长,长城,城币,币壹,壹圆"
-    },
-    {
-      "coinName": "1983年长城币伍角",
-      "normalizedBoxCode": "8653732001",
-      "displayBoxCode": "8653732-001",
-      "gradingCompany": "NGC",
-      "grade": "待复核",
-      "platform": "赵涌在线",
-      "detailUrl": "https://zhaoonline.com/zhongguoliutongjinianbi/10350931.shtml",
-      "officialCertUrl": "https://www.ngccoin.com/certlookup/8653732-001/",
-      "price": 340,
-      "priceWithFee": 367.2,
-      "transactedAt": "2026-06-24 21:41:25",
-      "productCode": "869208005",
-      "verificationStatus": "official_pending",
-      "saleStatus": "已售",
-      "keywords": "币,1983年,年长,长城,城币,币伍,伍角"
-    },
-    {
-      "coinName": "1983年长城币壹圆",
-      "normalizedBoxCode": "8547628005",
-      "displayBoxCode": "8547628-005",
-      "gradingCompany": "NGC",
-      "grade": "MS 68",
-      "platform": "赵涌在线",
-      "detailUrl": "https://zhaoonline.com/zhongguoliutongjinianbi/10359819.shtml",
-      "officialCertUrl": "https://www.ngccoin.com/certlookup/8547628-005/68/",
-      "price": 2400,
-      "priceWithFee": 2592,
-      "transactedAt": "2026-06-24 21:30:45",
-      "productCode": "869854005",
-      "verificationStatus": "official_pending",
-      "saleStatus": "已售",
-      "keywords": "币,1983年,年长,长城,城币,币壹,壹圆"
-    },
-    {
-      "coinName": "1983年长城币伍角",
-      "normalizedBoxCode": "8618025005",
-      "displayBoxCode": "8618025-005",
-      "gradingCompany": "NGC",
-      "grade": "MS 67",
-      "platform": "赵涌在线",
-      "detailUrl": "https://zhaoonline.com/zhongguoliutongjinianbi/10350936.shtml",
-      "officialCertUrl": "https://www.ngccoin.com/certlookup/8618025-005/67/",
-      "price": 530,
-      "priceWithFee": 572.4,
-      "transactedAt": "2026-06-24 21:26:45",
-      "productCode": "869208010",
-      "verificationStatus": "official_pending",
-      "saleStatus": "已售",
-      "keywords": "币,1983年,年长,长城,城币,币伍,伍角"
     },
     {
       "coinName": "1983年长城币伍角",

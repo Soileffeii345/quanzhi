@@ -1,12 +1,12 @@
 {
   "coinName": "2004年精制",
   "slug": "7e4598ad",
-  "saleCount": 21,
+  "saleCount": 19,
   "keywords": "币,2004年,年中,中国,国宝,宝岛,岛台,台湾,湾日,日月,月潭,潭精,精制,制流,流通,通纪,纪念,念币,评级,年世,世界,界文,文化,化遗,遗产,产苏,苏州,州古,古典,典园,园林,林精,潭鹅,鹅銮,銮鼻,鼻精,币各,各一,一枚,枚共,共二,二枚,产周,周口,口店,店北,北京,京人,人遗,遗址,址精,币二",
   "priceStats": {
     "low": 120,
     "high": 610,
-    "avg": 289,
+    "avg": 303,
     "latest": 120
   },
   "records": [
@@ -196,40 +196,6 @@
       "verificationStatus": "official_pending",
       "saleStatus": "已售",
       "keywords": "币,2004年,年世,世界,界文,文化,化遗,遗产,产苏,苏州,州古,古典,典园,园林,林精,精制,制流,流通,通纪,纪念,念币,评级"
-    },
-    {
-      "coinName": "2004年世界文化遗产-苏州古典园林精制流通纪念币",
-      "normalizedBoxCode": "6721107006",
-      "displayBoxCode": "6721107-006",
-      "gradingCompany": "NGC",
-      "grade": "PF 67 ULTRA CAMEO",
-      "platform": "赵涌在线",
-      "detailUrl": "https://zhaoonline.com/zhongguoliutongjinianbi/10355205.shtml",
-      "officialCertUrl": "https://www.ngccoin.com/certlookup/6721107-006/67/",
-      "price": 160,
-      "priceWithFee": 172.8,
-      "transactedAt": "2026-06-24 21:52:05",
-      "productCode": "869127012",
-      "verificationStatus": "official_pending",
-      "saleStatus": "已售",
-      "keywords": "币,2004年,年世,世界,界文,文化,化遗,遗产,产苏,苏州,州古,古典,典园,园林,林精,精制,制流,流通,通纪,纪念,念币,评级"
-    },
-    {
-      "coinName": "2004年世界文化遗产-周口店“北京人”遗址精制流通纪念币",
-      "normalizedBoxCode": "8659676027",
-      "displayBoxCode": "8659676-027",
-      "gradingCompany": "NGC",
-      "grade": "PF 67 ULTRA CAMEO",
-      "platform": "赵涌在线",
-      "detailUrl": "https://zhaoonline.com/zhongguoliutongjinianbi/10359863.shtml",
-      "officialCertUrl": "https://www.ngccoin.com/certlookup/8659676-027/67/",
-      "price": 150,
-      "priceWithFee": 162,
-      "transactedAt": "2026-06-24 21:33:25",
-      "productCode": "869854049",
-      "verificationStatus": "official_pending",
-      "saleStatus": "已售",
-      "keywords": "币,2004年,年世,世界,界文,文化,化遗,遗产,产周,周口,口店,店北,北京,京人,人遗,遗址,址精,精制,制流,流通,通纪,纪念,念币,评级"
     },
     {
       "coinName": "2004年世界文化遗产-周口店“北京人”遗址精制流通纪念币",

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T04:39:29.087Z",
-  "totalCoins": 2703,
-  "totalSales": 9766,
+  "generatedAt": "2026-12-08T10:20:41.702Z",
+  "totalCoins": 2701,
+  "totalSales": 9729,
   "coins": [
     {
       "coinName": "2025年中国龙31.104克普制银币",
@@ -16,7 +16,7 @@
     {
       "coinName": "2026年生肖",
       "slug": "7e211c08",
-      "saleCount": 248,
+      "saleCount": 244,
       "keywords": "钞,2026年,生肖,年马,马年,年生,肖纪,纪念,念钞,钞元,币,年丙,丙午,午马,肖流,流通,通纪,念币,元连,连号,号十,十枚,号枚,元三,三枚,元四,四枚,号二,二枚,元二,币二,年甲,甲午",
       "latestPrice": 280,
       "latestDate": "2026-08-08 21:47:05",
@@ -36,7 +36,7 @@
     {
       "coinName": "2026年中国龙31.104克普制银币",
       "slug": "03723c0d",
-      "saleCount": 178,
+      "saleCount": 177,
       "keywords": "银,币,2026年,31.104克,年中,中国,国龙,龙克,克普,普制,制银,银币,币龙,龙的,的奇,奇迹,迹智,智能,能卡,币卡,卡册,龙腾,腾献,献瑞,瑞智,金,币金,金总,总封,封装,装智",
       "latestPrice": 1560,
       "latestDate": "2026-08-17 20:29:10",
@@ -86,7 +86,7 @@
     {
       "coinName": "第三版人民币1元五星水印",
       "slug": "075b16d9",
-      "saleCount": 79,
+      "saleCount": 77,
       "keywords": "币,第三,三版,版人,人民,民币,币元,元五,五星,星水,水印,印二,二枚",
       "latestPrice": 230,
       "latestDate": "2026-10-05 19:05:10",
@@ -124,16 +124,6 @@
       "priceHigh": 4850
     },
     {
-      "coinName": "第三版人民币10元",
-      "slug": "50408a2e",
-      "saleCount": 57,
-      "keywords": "币,第三,三版,版人,人民,民币,币元,元荧,荧光,光版",
-      "latestPrice": 370,
-      "latestDate": "2026-09-12 21:13:00",
-      "priceLow": 120,
-      "priceHigh": 4150
-    },
-    {
       "coinName": "第四套/第四版人民币1980年版1元",
       "slug": "784a7caf",
       "saleCount": 56,
@@ -152,6 +142,16 @@
       "latestDate": "2026-04-07 13:24:44",
       "priceLow": 9000,
       "priceHigh": 37000
+    },
+    {
+      "coinName": "第三版人民币10元",
+      "slug": "50408a2e",
+      "saleCount": 55,
+      "keywords": "币,第三,三版,版人,人民,民币,币元,元荧,荧光,光版",
+      "latestPrice": 370,
+      "latestDate": "2026-09-12 21:13:00",
+      "priceLow": 120,
+      "priceHigh": 4150
     },
     {
       "coinName": "2025年15克银币",
@@ -236,7 +236,7 @@
     {
       "coinName": "第三版人民币5元",
       "slug": "0d15a046",
-      "saleCount": 38,
+      "saleCount": 37,
       "keywords": "币,第三,三版,版人,人民,民币,币元,元二,二枚,金,元金,金浅,浅版",
       "latestPrice": 320,
       "latestDate": "2026-10-17 22:12:40",
@@ -264,24 +264,14 @@
       "priceHigh": 20155
     },
     {
-      "coinName": "1983年长城币",
-      "slug": "6b6cd044",
-      "saleCount": 34,
-      "keywords": "币,1983年,年长,长城,城币,币壹,壹角,币贰,贰角,币伍,伍角,壹圆",
-      "latestPrice": 2150,
-      "latestDate": "2026-08-05 19:29:35",
-      "priceLow": 250,
-      "priceHigh": 2400
-    },
-    {
       "coinName": "第三版人民币2角红冠2罗马",
       "slug": "793fc9b7",
-      "saleCount": 33,
+      "saleCount": 32,
       "keywords": "币,第三,三版,版人,人民,民币,币角,角红,红冠,冠罗,罗马,马二,二枚,马五,五枚",
       "latestPrice": 230,
       "latestDate": "2026-10-10 21:26:05",
       "priceLow": 80,
-      "priceHigh": 4500
+      "priceHigh": 810
     },
     {
       "coinName": "2015年生肖5盎司银币",
@@ -302,6 +292,16 @@
       "latestDate": "2026-01-21 19:37:02",
       "priceLow": 5460,
       "priceHigh": 29030
+    },
+    {
+      "coinName": "1983年长城币",
+      "slug": "6b6cd044",
+      "saleCount": 31,
+      "keywords": "币,1983年,年长,长城,城币,币壹,壹角,币贰,贰角,币伍,伍角,壹圆",
+      "latestPrice": 2150,
+      "latestDate": "2026-08-05 19:29:35",
+      "priceLow": 250,
+      "priceHigh": 2400
     },
     {
       "coinName": "2013年生肖31.104克精制银币",
@@ -444,16 +444,6 @@
       "priceHigh": 540
     },
     {
-      "coinName": "第三版人民币2元五星水印",
-      "slug": "09b03f7a",
-      "saleCount": 23,
-      "keywords": "币,第三,三版,版人,人民,民币,币元,元五,五星,星水,水印",
-      "latestPrice": 1620,
-      "latestDate": "2026-08-14 19:52:40",
-      "priceLow": 840,
-      "priceHigh": 5000
-    },
-    {
       "coinName": "第二版人民币天安门红1元",
       "slug": "505e6a1f",
       "saleCount": 23,
@@ -492,6 +482,16 @@
       "latestDate": "2026-10-06 21:37:45",
       "priceLow": 90,
       "priceHigh": 820
+    },
+    {
+      "coinName": "第三版人民币2元五星水印",
+      "slug": "09b03f7a",
+      "saleCount": 21,
+      "keywords": "币,第三,三版,版人,人民,民币,币元,元五,五星,星水,水印",
+      "latestPrice": 1620,
+      "latestDate": "2026-08-14 19:52:40",
+      "priceLow": 840,
+      "priceHigh": 5000
     },
     {
       "coinName": "2025年吉祥文化30克精制银币",
@@ -542,16 +542,6 @@
       "latestDate": "2026-08-17 20:28:40",
       "priceLow": 700,
       "priceHigh": 1560
-    },
-    {
-      "coinName": "2004年精制",
-      "slug": "7e4598ad",
-      "saleCount": 21,
-      "keywords": "币,2004年,年中,中国,国宝,宝岛,岛台,台湾,湾日,日月,月潭,潭精,精制,制流,流通,通纪,纪念,念币,评级,年世,世界,界文,文化,化遗,遗产,产苏,苏州,州古,古典,典园,园林,林精,潭鹅,鹅銮,銮鼻,鼻精,币各,各一,一枚,枚共,共二,二枚,产周,周口,口店,店北,北京,京人,人遗,遗址,址精,币二",
-      "latestPrice": 120,
-      "latestDate": "2026-08-05 20:10:35",
-      "priceLow": 120,
-      "priceHigh": 610
     },
     {
       "coinName": "2023年2盎司金币",
@@ -634,6 +624,16 @@
       "priceHigh": 4850
     },
     {
+      "coinName": "2004年精制",
+      "slug": "7e4598ad",
+      "saleCount": 19,
+      "keywords": "币,2004年,年中,中国,国宝,宝岛,岛台,台湾,湾日,日月,月潭,潭精,精制,制流,流通,通纪,纪念,念币,评级,年世,世界,界文,文化,化遗,遗产,产苏,苏州,州古,古典,典园,园林,林精,潭鹅,鹅銮,銮鼻,鼻精,币各,各一,一枚,枚共,共二,二枚,产周,周口,口店,店北,北京,京人,人遗,遗址,址精,币二",
+      "latestPrice": 120,
+      "latestDate": "2026-08-05 20:10:35",
+      "priceLow": 120,
+      "priceHigh": 610
+    },
+    {
       "coinName": "第四套/第四版人民币1980年版2元",
       "slug": "784a7cd0",
       "saleCount": 18,
@@ -702,16 +702,6 @@
       "latestDate": "2026-07-03 18:14:18",
       "priceLow": 490,
       "priceHigh": 8800
-    },
-    {
-      "coinName": "1999年建国",
-      "slug": "4a60612c",
-      "saleCount": 17,
-      "keywords": "钞,1999年,重大事件,年建,建国,国周,周年,年纪,纪念,念钞,钞伍,伍拾,拾圆,钞元,年伍,圆纪",
-      "latestPrice": 240,
-      "latestDate": "2026-08-11 19:54:35",
-      "priceLow": 170,
-      "priceHigh": 720
     },
     {
       "coinName": "2024年8克金币",
@@ -792,6 +782,16 @@
       "latestDate": "2026-08-08 20:44:50",
       "priceLow": 590,
       "priceHigh": 1260
+    },
+    {
+      "coinName": "1999年建国",
+      "slug": "4a60612c",
+      "saleCount": 16,
+      "keywords": "钞,1999年,重大事件,年建,建国,国周,周年,年纪,纪念,念钞,钞伍,伍拾,拾圆,钞元,年伍,圆纪",
+      "latestPrice": 240,
+      "latestDate": "2026-08-11 19:54:35",
+      "priceLow": 170,
+      "priceHigh": 720
     },
     {
       "coinName": "2021年8克金币",
@@ -964,16 +964,6 @@
       "priceHigh": 7900
     },
     {
-      "coinName": "1992年精制",
-      "slug": "4a605c02",
-      "saleCount": 14,
-      "keywords": "币,1992年,年中,中国,国精,精制,制硬,硬币,币角,评级,币元,币伍,伍角,年宪,宪法,法颁,颁布,布十,十周,周年,年精,制流,流通,通纪,纪念,念币,伍分,币壹,壹分,分二,二枚,壹角,角二,年年,年宋,宋庆,庆龄,龄诞,诞辰,辰周,币各,各一,一枚,枚共,共二",
-      "latestPrice": 230,
-      "latestDate": "2026-08-05 20:41:05",
-      "priceLow": 70,
-      "priceHigh": 350
-    },
-    {
       "coinName": "1994年精制",
       "slug": "4a6174c4",
       "saleCount": 14,
@@ -992,16 +982,6 @@
       "latestDate": "2026-08-10 20:20:10",
       "priceLow": 570,
       "priceHigh": 840
-    },
-    {
-      "coinName": "1996年精制",
-      "slug": "4a628d86",
-      "saleCount": 13,
-      "keywords": "币,1996年,年中,中国,国精,精制,制硬,硬币,币伍,伍角,角二,二枚,评级,币壹,壹角,角三,三枚,年朱,朱德,德诞,诞辰,辰周,周年,年精,制流,流通,通纪,纪念,念币,壹圆,圆二",
-      "latestPrice": 660,
-      "latestDate": "2026-09-30 21:34:35",
-      "priceLow": 240,
-      "priceHigh": 1020
     },
     {
       "coinName": "1997年3.11克金币",
@@ -1274,16 +1254,6 @@
       "priceHigh": 150
     },
     {
-      "coinName": "1981年长城币",
-      "slug": "6b910146",
-      "saleCount": 12,
-      "keywords": "币,1981年,年长,长城,城币,币壹,壹圆,币伍,伍角,角年,年世,世界,界文,文化,化遗,遗产,产颐,颐和,和园,园流,流通,通纪,纪念,念币,币各,各二,二枚,枚共,共四,四枚,壹角,角伍,角各,各一,一枚,共二,币四,枚一,一套",
-      "latestPrice": 150,
-      "latestDate": "2026-08-12 20:33:25",
-      "priceLow": 80,
-      "priceHigh": 7700
-    },
-    {
       "coinName": "1995年15.552克金币",
       "slug": "2c5e2f42",
       "saleCount": 12,
@@ -1292,6 +1262,16 @@
       "latestDate": "2025-12-12 20:11:46",
       "priceLow": 10980,
       "priceHigh": 43000
+    },
+    {
+      "coinName": "1992年精制",
+      "slug": "4a605c02",
+      "saleCount": 12,
+      "keywords": "币,1992年,年中,中国,国精,精制,制硬,硬币,币角,评级,币元,币伍,伍角,年宪,宪法,法颁,颁布,布十,十周,周年,年精,制流,流通,通纪,纪念,念币,伍分,分二,二枚,币壹,壹角,角二,年年,年宋,宋庆,庆龄,龄诞,诞辰,辰周,币各,各一,一枚,枚共,共二",
+      "latestPrice": 230,
+      "latestDate": "2026-08-05 20:41:05",
+      "priceLow": 70,
+      "priceHigh": 350
     },
     {
       "coinName": "1997年31.104克精制银币",
@@ -1434,16 +1414,6 @@
       "priceHigh": 1720
     },
     {
-      "coinName": "2010年世博精制",
-      "slug": "0416d580",
-      "saleCount": 11,
-      "keywords": "币,2010年,重大事件,年上,上海,海世,世博,博会,会精,精制,制流,流通,通纪,纪念,念币,评级,币六,六枚,币二,二枚",
-      "latestPrice": 310,
-      "latestDate": "2026-09-30 22:00:35",
-      "priceLow": 110,
-      "priceHigh": 4300
-    },
-    {
       "coinName": "2021年建党8克金币",
       "slug": "3c277bb9",
       "saleCount": 11,
@@ -1482,6 +1452,16 @@
       "latestDate": "2026-07-05 21:06:20",
       "priceLow": 1100,
       "priceHigh": 8500
+    },
+    {
+      "coinName": "1996年精制",
+      "slug": "4a628d86",
+      "saleCount": 10,
+      "keywords": "币,1996年,年中,中国,国精,精制,制硬,硬币,币伍,伍角,角二,二枚,评级,币壹,壹角,角三,三枚,年朱,朱德,德诞,诞辰,辰周,周年,年精,制流,流通,通纪,纪念,念币,壹圆,圆二",
+      "latestPrice": 660,
+      "latestDate": "2026-09-30 21:34:35",
+      "priceLow": 350,
+      "priceHigh": 1020
     },
     {
       "coinName": "第三版人民币5角平版水印",
@@ -1574,16 +1554,6 @@
       "priceHigh": 2400
     },
     {
-      "coinName": "2000年精制",
-      "slug": "7e47ca31",
-      "saleCount": 10,
-      "keywords": "币,2000年,年纪,纪念,念敦,敦煌,煌藏,藏经,经洞,洞发,发现,现周,周年,年精,精制,制流,流通,通纪,念币,评级,年中,中国,国精,制硬,硬币,币角,年敦,制纪,年迎,迎接,接新,新世,世纪,纪精,新实,实际,际精,币伍,伍分",
-      "latestPrice": 7000,
-      "latestDate": "2026-08-05 19:22:05",
-      "priceLow": 240,
-      "priceHigh": 7000
-    },
-    {
       "coinName": "2016年生肖31.104克银币",
       "slug": "42e112c0",
       "saleCount": 10,
@@ -1614,14 +1584,14 @@
       "priceHigh": 4050
     },
     {
-      "coinName": "1991年精制",
-      "slug": "4a5fcfa1",
+      "coinName": "1981年长城币",
+      "slug": "6b910146",
       "saleCount": 10,
-      "keywords": "币,1991年,年中,中国,国精,精制,制硬,硬币,币伍,伍角,评级,币贰,贰分,币壹,壹分,壹圆,伍分,壹角",
-      "latestPrice": 320,
-      "latestDate": "2026-08-12 20:34:05",
-      "priceLow": 90,
-      "priceHigh": 860
+      "keywords": "币,1981年,年长,长城,城币,币壹,壹圆,币伍,伍角,角年,年世,世界,界文,文化,化遗,遗产,产颐,颐和,和园,园流,流通,通纪,纪念,念币,币各,各二,二枚,枚共,共四,四枚,币四,枚一,一套",
+      "latestPrice": 150,
+      "latestDate": "2026-08-12 20:33:25",
+      "priceLow": 80,
+      "priceHigh": 7700
     },
     {
       "coinName": "1990年龙凤2克精制银币",
@@ -1632,6 +1602,16 @@
       "latestDate": "2026-09-28 21:29:05",
       "priceLow": 510,
       "priceHigh": 6100
+    },
+    {
+      "coinName": "2010年世博精制",
+      "slug": "0416d580",
+      "saleCount": 10,
+      "keywords": "币,2010年,重大事件,年上,上海,海世,世博,博会,会精,精制,制流,流通,通纪,纪念,念币,评级,币六,六枚,币二,二枚",
+      "latestPrice": 310,
+      "latestDate": "2026-09-30 22:00:35",
+      "priceLow": 110,
+      "priceHigh": 4300
     },
     {
       "coinName": "1993年熊猫",
@@ -1672,16 +1652,6 @@
       "latestDate": "2026-08-07 20:10:10",
       "priceLow": 200,
       "priceHigh": 260
-    },
-    {
-      "coinName": "2006年精制",
-      "slug": "7e447feb",
-      "saleCount": 10,
-      "keywords": "币,2006年,年世,世界,界文,文化,化遗,遗产,产颐,颐和,和园,园精,精制,制流,流通,通纪,纪念,念币,评级",
-      "latestPrice": 110,
-      "latestDate": "2026-08-12 19:43:25",
-      "priceLow": 85,
-      "priceHigh": 380
     },
     {
       "coinName": "1998年熊猫31.104克普制银币",
@@ -1814,6 +1784,16 @@
       "priceHigh": 3200
     },
     {
+      "coinName": "2000年精制",
+      "slug": "7e47ca31",
+      "saleCount": 9,
+      "keywords": "币,2000年,年纪,纪念,念敦,敦煌,煌藏,藏经,经洞,洞发,发现,现周,周年,年精,精制,制流,流通,通纪,念币,评级,年中,中国,国精,制硬,硬币,币角,年敦,制纪,年迎,迎接,接新,新世,世纪,纪精,新实,实际,际精",
+      "latestPrice": 7000,
+      "latestDate": "2026-08-05 19:22:05",
+      "priceLow": 240,
+      "priceHigh": 7000
+    },
+    {
       "coinName": "1987年第六届运动会流通纪念币",
       "slug": "219bed5e",
       "saleCount": 9,
@@ -1822,6 +1802,16 @@
       "latestDate": "2026-07-29 21:02:05",
       "priceLow": 350,
       "priceHigh": 1160
+    },
+    {
+      "coinName": "1991年精制",
+      "slug": "4a5fcfa1",
+      "saleCount": 9,
+      "keywords": "币,1991年,年中,中国,国精,精制,制硬,硬币,币伍,伍角,评级,币壹,壹分,壹圆,伍分,壹角",
+      "latestPrice": 320,
+      "latestDate": "2026-08-12 20:34:05",
+      "priceLow": 90,
+      "priceHigh": 860
     },
     {
       "coinName": "2021年吉祥文化3克金币",
@@ -2254,6 +2244,16 @@
       "priceHigh": 7355
     },
     {
+      "coinName": "2006年精制",
+      "slug": "7e447feb",
+      "saleCount": 8,
+      "keywords": "币,2006年,年世,世界,界文,文化,化遗,遗产,产颐,颐和,和园,园精,精制,制流,流通,通纪,纪念,念币,评级",
+      "latestPrice": 110,
+      "latestDate": "2026-08-12 19:43:25",
+      "priceLow": 100,
+      "priceHigh": 380
+    },
+    {
       "coinName": "2013年7.776克精制金币",
       "slug": "613a3fc7",
       "saleCount": 8,
@@ -2302,16 +2302,6 @@
       "latestDate": "2026-08-08 20:30:10",
       "priceLow": 100,
       "priceHigh": 320
-    },
-    {
-      "coinName": "1980年中国硬币贰分",
-      "slug": "57185648",
-      "saleCount": 7,
-      "keywords": "币,1980年,年中,中国,国硬,硬币,币贰,贰分",
-      "latestPrice": 560,
-      "latestDate": "2026-08-12 20:09:25",
-      "priceLow": 450,
-      "priceHigh": 820
     },
     {
       "coinName": "民国三年交通银行上海地名拾圆",
@@ -2722,6 +2712,16 @@
       "latestDate": "2026-08-06 20:21:00",
       "priceLow": 230,
       "priceHigh": 1480
+    },
+    {
+      "coinName": "1980年中国硬币贰分",
+      "slug": "57185648",
+      "saleCount": 6,
+      "keywords": "币,1980年,年中,中国,国硬,硬币,币贰,贰分",
+      "latestPrice": 560,
+      "latestDate": "2026-08-12 20:09:25",
+      "priceLow": 450,
+      "priceHigh": 820
     },
     {
       "coinName": "1945年银币",
@@ -5384,16 +5384,6 @@
       "priceHigh": 1900
     },
     {
-      "coinName": "1998年中国珍稀野生动物-扬子鳄流通纪念币",
-      "slug": "79aae30f",
-      "saleCount": 4,
-      "keywords": "币,1998年,年中,中国,国珍,珍稀,稀野,野生,生动,动物,物扬,扬子,子鳄,鳄流,流通,通纪,纪念,念币",
-      "latestPrice": 660,
-      "latestDate": "2026-09-30 21:59:35",
-      "priceLow": 300,
-      "priceHigh": 1040
-    },
-    {
       "coinName": "2022年奥地利海洋生物纪念币",
       "slug": "52af1519",
       "saleCount": 4,
@@ -6944,16 +6934,6 @@
       "priceHigh": 820
     },
     {
-      "coinName": "1964年中国硬币贰分",
-      "slug": "70f61b3a",
-      "saleCount": 3,
-      "keywords": "币,1964年,年中,中国,国硬,硬币,币贰,贰分",
-      "latestPrice": 100,
-      "latestDate": "2026-08-05 20:39:35",
-      "priceLow": 70,
-      "priceHigh": 100
-    },
-    {
       "coinName": "1998年生肖3.11克精制金币",
       "slug": "70f090e3",
       "saleCount": 3,
@@ -7402,6 +7382,16 @@
       "latestDate": "2026-02-26 20:08:38",
       "priceLow": 800,
       "priceHigh": 1800
+    },
+    {
+      "coinName": "1998年中国珍稀野生动物-扬子鳄流通纪念币",
+      "slug": "79aae30f",
+      "saleCount": 3,
+      "keywords": "币,1998年,年中,中国,国珍,珍稀,稀野,野生,生动,动物,物扬,扬子,子鳄,鳄流,流通,通纪,纪念,念币",
+      "latestPrice": 660,
+      "latestDate": "2026-09-30 21:59:35",
+      "priceLow": 300,
+      "priceHigh": 1040
     },
     {
       "coinName": "1996年熊猫15.552克金币",
@@ -10364,6 +10354,16 @@
       "priceHigh": 1800
     },
     {
+      "coinName": "1964年中国硬币贰分",
+      "slug": "70f61b3a",
+      "saleCount": 2,
+      "keywords": "币,1964年,年中,中国,国硬,硬币,币贰,贰分",
+      "latestPrice": 100,
+      "latestDate": "2026-08-05 20:39:35",
+      "priceLow": 70,
+      "priceHigh": 100
+    },
+    {
       "coinName": "1994年中国硬币壹角",
       "slug": "319b150e",
       "saleCount": 2,
@@ -10642,16 +10642,6 @@
       "latestDate": "2026-03-11 18:03:10",
       "priceLow": 1050,
       "priceHigh": 2250
-    },
-    {
-      "coinName": "2009年生肖精制",
-      "slug": "1dbcd6f3",
-      "saleCount": 2,
-      "keywords": "币,2009年,生肖,年己,己丑,丑牛,牛年,年生,肖精,精制,制流,流通,通纪,纪念,念币,评级",
-      "latestPrice": 500,
-      "latestDate": "2026-07-29 20:02:05",
-      "priceLow": 500,
-      "priceHigh": 510
     },
     {
       "coinName": "民国开国纪念币孙像上六角星壹圆银元",
@@ -19704,6 +19694,16 @@
       "priceHigh": 28400
     },
     {
+      "coinName": "2009年生肖精制",
+      "slug": "1dbcd6f3",
+      "saleCount": 1,
+      "keywords": "币,2009年,生肖,年己,己丑,丑牛,牛年,年生,肖精,精制,制流,流通,通纪,纪念,念币,评级",
+      "latestPrice": 500,
+      "latestDate": "2026-07-29 20:02:05",
+      "priceLow": 500,
+      "priceHigh": 500
+    },
+    {
       "coinName": "2010年熊猫5盎司银币",
       "slug": "5f775d5d",
       "saleCount": 1,
@@ -23554,16 +23554,6 @@
       "priceHigh": 2250
     },
     {
-      "coinName": "1985年庆祝西藏自治区成立20周年、1987年内蒙古自治区成立40周年、1988年宁夏回族自治区成立30周年流通纪念币",
-      "slug": "3213693d",
-      "saleCount": 1,
-      "keywords": "币,1985年,年庆,庆祝,祝西,西藏,藏自,自治,治区,区成,成立,立周,周年,年年,年内,内蒙,蒙古,古自,年宁,宁夏,夏回,回族,族自,年流,流通,通纪,纪念,念币,币各,各一,一枚,枚共,共三,三枚",
-      "latestPrice": 1400,
-      "latestDate": "2026-06-24 21:25:25",
-      "priceLow": 1400,
-      "priceHigh": 1400
-    },
-    {
       "coinName": "2023年15克精制金币",
       "slug": "5ed403f7",
       "saleCount": 1,
@@ -25512,16 +25502,6 @@
       "latestDate": "2026-07-15 19:46:45",
       "priceLow": 140,
       "priceHigh": 140
-    },
-    {
-      "coinName": "1987年第六届运动会-足球流通纪念币",
-      "slug": "36ba7d5b",
-      "saleCount": 1,
-      "keywords": "币,1987年,年第,第六,六届,届运,运动,动会,会足,足球,球流,流通,通纪,纪念,念币",
-      "latestPrice": 180,
-      "latestDate": "2026-06-24 21:29:25",
-      "priceLow": 180,
-      "priceHigh": 180
     },
     {
       "coinName": "1987年第6届运动会纪念币",

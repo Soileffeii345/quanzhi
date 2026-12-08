@@ -1,12 +1,12 @@
 {
   "coinName": "1992年精制",
   "slug": "4a605c02",
-  "saleCount": 14,
-  "keywords": "币,1992年,年中,中国,国精,精制,制硬,硬币,币角,评级,币元,币伍,伍角,年宪,宪法,法颁,颁布,布十,十周,周年,年精,制流,流通,通纪,纪念,念币,伍分,币壹,壹分,分二,二枚,壹角,角二,年年,年宋,宋庆,庆龄,龄诞,诞辰,辰周,币各,各一,一枚,枚共,共二",
+  "saleCount": 12,
+  "keywords": "币,1992年,年中,中国,国精,精制,制硬,硬币,币角,评级,币元,币伍,伍角,年宪,宪法,法颁,颁布,布十,十周,周年,年精,制流,流通,通纪,纪念,念币,伍分,分二,二枚,币壹,壹角,角二,年年,年宋,宋庆,庆龄,龄诞,诞辰,辰周,币各,各一,一枚,枚共,共二",
   "priceStats": {
     "low": 70,
     "high": 350,
-    "avg": 169,
+    "avg": 175,
     "latest": 230
   },
   "records": [
@@ -162,40 +162,6 @@
       "verificationStatus": "official_pending",
       "saleStatus": "已售",
       "keywords": "币,1992年,年中,中国,国精,精制,制硬,硬币,币元,评级"
-    },
-    {
-      "coinName": "1992年中国精制硬币伍分",
-      "normalizedBoxCode": "8617331030",
-      "displayBoxCode": "8617331-030",
-      "gradingCompany": "NGC",
-      "grade": "待复核",
-      "platform": "赵涌在线",
-      "detailUrl": "https://zhaoonline.com/zhongguoliutongjinianbi/10355208.shtml",
-      "officialCertUrl": "https://www.ngccoin.com/certlookup/8617331-030/",
-      "price": 70,
-      "priceWithFee": 75.6,
-      "transactedAt": "2026-06-24 21:38:45",
-      "productCode": "869127015",
-      "verificationStatus": "official_pending",
-      "saleStatus": "已售",
-      "keywords": "币,1992年,年中,中国,国精,精制,制硬,硬币,币伍,伍分,评级"
-    },
-    {
-      "coinName": "1992年中国精制硬币壹分",
-      "normalizedBoxCode": "8815786013",
-      "displayBoxCode": "8815786-013",
-      "gradingCompany": "NGC",
-      "grade": "待复核",
-      "platform": "赵涌在线",
-      "detailUrl": "https://zhaoonline.com/zhongguoliutongjinianbi/10359583.shtml",
-      "officialCertUrl": "https://www.ngccoin.com/certlookup/8815786-013/",
-      "price": 190,
-      "priceWithFee": 205.2,
-      "transactedAt": "2026-06-24 21:36:05",
-      "productCode": "870469008",
-      "verificationStatus": "official_pending",
-      "saleStatus": "已售",
-      "keywords": "币,1992年,年中,中国,国精,精制,制硬,硬币,币壹,壹分,评级"
     },
     {
       "coinName": "1992年中国精制硬币伍分二枚",

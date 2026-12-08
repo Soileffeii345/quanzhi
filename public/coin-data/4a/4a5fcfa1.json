@@ -1,12 +1,12 @@
 {
   "coinName": "1991年精制",
   "slug": "4a5fcfa1",
-  "saleCount": 10,
-  "keywords": "币,1991年,年中,中国,国精,精制,制硬,硬币,币伍,伍角,评级,币贰,贰分,币壹,壹分,壹圆,伍分,壹角",
+  "saleCount": 9,
+  "keywords": "币,1991年,年中,中国,国精,精制,制硬,硬币,币伍,伍角,评级,币壹,壹分,壹圆,伍分,壹角",
   "priceStats": {
     "low": 90,
     "high": 860,
-    "avg": 396,
+    "avg": 403,
     "latest": 320
   },
   "records": [
@@ -60,23 +60,6 @@
       "verificationStatus": "official_pending",
       "saleStatus": "已售",
       "keywords": "币,1991年,年中,中国,国精,精制,制硬,硬币,币伍,伍角,评级"
-    },
-    {
-      "coinName": "1991年中国精制硬币贰分",
-      "normalizedBoxCode": "8547628014",
-      "displayBoxCode": "8547628-014",
-      "gradingCompany": "NGC",
-      "grade": "PF 67",
-      "platform": "赵涌在线",
-      "detailUrl": "https://zhaoonline.com/zhongguoliutongjinianbi/10359825.shtml",
-      "officialCertUrl": "https://www.ngccoin.com/certlookup/8547628-014/67/",
-      "price": 330,
-      "priceWithFee": 356.4,
-      "transactedAt": "2026-06-24 21:46:05",
-      "productCode": "869854011",
-      "verificationStatus": "official_pending",
-      "saleStatus": "已售",
-      "keywords": "币,1991年,年中,中国,国精,精制,制硬,硬币,币贰,贰分,评级"
     },
     {
       "coinName": "1991年中国精制硬币壹分",

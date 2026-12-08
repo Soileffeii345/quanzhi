@@ -1,12 +1,12 @@
 {
   "coinName": "第三版人民币1元五星水印",
   "slug": "075b16d9",
-  "saleCount": 79,
+  "saleCount": 77,
   "keywords": "币,第三,三版,版人,人民,民币,币元,元五,五星,星水,水印,印二,二枚",
   "priceStats": {
     "low": 65,
     "high": 650,
-    "avg": 253,
+    "avg": 257,
     "latest": 230
   },
   "records": [
@@ -1315,40 +1315,6 @@
       "priceWithFee": 237.6,
       "transactedAt": "2026-07-04 21:00:25",
       "productCode": "870329032",
-      "verificationStatus": "official_pending",
-      "saleStatus": "已售",
-      "keywords": "币,第三,三版,版人,人民,民币,币元,元五,五星,星水,水印"
-    },
-    {
-      "coinName": "第三版人民币1元五星水印",
-      "normalizedBoxCode": "6061007043",
-      "displayBoxCode": "6061007-043",
-      "gradingCompany": "NGC",
-      "grade": "待复核",
-      "platform": "赵涌在线",
-      "detailUrl": "https://zhaoonline.com/disanbanrenminbi/10355252.shtml",
-      "officialCertUrl": "https://www.ngccoin.com/certlookup/6061007-043/",
-      "price": 80,
-      "priceWithFee": 86.4,
-      "transactedAt": "2026-06-25 19:30:10",
-      "productCode": "869682003",
-      "verificationStatus": "official_pending",
-      "saleStatus": "已售",
-      "keywords": "币,第三,三版,版人,人民,民币,币元,元五,五星,星水,水印"
-    },
-    {
-      "coinName": "第三版人民币1元五星水印",
-      "normalizedBoxCode": "6061007041",
-      "displayBoxCode": "6061007-041",
-      "gradingCompany": "NGC",
-      "grade": "待复核",
-      "platform": "赵涌在线",
-      "detailUrl": "https://zhaoonline.com/disanbanrenminbi/10355251.shtml",
-      "officialCertUrl": "https://www.ngccoin.com/certlookup/6061007-041/",
-      "price": 80,
-      "priceWithFee": 86.4,
-      "transactedAt": "2026-06-25 19:22:10",
-      "productCode": "869682002",
       "verificationStatus": "official_pending",
       "saleStatus": "已售",
       "keywords": "币,第三,三版,版人,人民,民币,币元,元五,五星,星水,水印"
