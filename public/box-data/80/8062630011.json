@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "query": "8062630011",
+  "match": "exact",
+  "records": [
+    {
+      "normalizedBoxCode": "8062630011",
+      "displayBoxCode": "8062630-011",
+      "gradingCompany": "NGC",
+      "grade": "待复核",
+      "coinName": "民国七年广东省银行兑换券伍拾圆",
+      "platform": "赵涌在线",
+      "detailUrl": "https://zhaoonline.com/minguoshengshigejiyinhangzhichao/10624945.shtml",
+      "officialCertUrl": "https://www.ngccoin.com/certlookup/8062630-011/",
+      "price": 1680,
+      "priceWithFee": 1864.8,
+      "transactedAt": "2026-12-10 21:40:35",
+      "productCode": "902798003",
+      "evidenceImageUrl": "https://img3.zhaoonline.com/2026/46/902798003B.jpg",
+      "ocrConfidence": 31,
+      "verificationStatus": "official_pending",
+      "saleStatus": "已售",
+      "keywords": "银,历史币,民国,国七,七年,年广,广东,东省,省银,银行,行兑,兑换,换券,券伍,伍拾,拾圆"
+    }
+  ]
+}

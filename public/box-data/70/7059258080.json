@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "query": "7059258080",
+  "match": "exact",
+  "records": [
+    {
+      "normalizedBoxCode": "7059258080",
+      "displayBoxCode": "7059258-080",
+      "gradingCompany": "NGC",
+      "grade": "待复核",
+      "coinName": "第二版人民币水库5角深版无水印",
+      "platform": "赵涌在线",
+      "detailUrl": "https://zhaoonline.com/dierbanrenminbi/10680926.shtml",
+      "officialCertUrl": "https://www.ngccoin.com/certlookup/7059258-080/",
+      "price": 270,
+      "priceWithFee": 291.6,
+      "transactedAt": "2026-12-10 22:02:50",
+      "productCode": "910242001",
+      "evidenceImageUrl": "https://img3.zhaoonline.com/2026/49/910242001B.jpg",
+      "ocrConfidence": 29,
+      "verificationStatus": "official_pending",
+      "saleStatus": "已售",
+      "keywords": "币,第二,二版,版人,人民,民币,币水,水库,库角,角深,深版,版无,无水,水印"
+    }
+  ]
+}

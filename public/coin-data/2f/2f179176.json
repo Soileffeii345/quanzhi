@@ -1,0 +1,31 @@
+{
+  "coinName": "明治二十七年日本26.69克银币",
+  "slug": "2f179176",
+  "saleCount": 1,
+  "keywords": "银,币,26.69克,明治,治二,二十,十七,七年,年日,日本,本克,克银,银币,外国/特区",
+  "priceStats": {
+    "low": 800,
+    "high": 800,
+    "avg": 800,
+    "latest": 800
+  },
+  "records": [
+    {
+      "coinName": "明治二十七年日本26.69克银币",
+      "normalizedBoxCode": "90428771",
+      "displayBoxCode": "90428771",
+      "gradingCompany": "PCGS",
+      "grade": "待复核",
+      "platform": "赵涌在线",
+      "detailUrl": "https://zhaoonline.com/wgjsbizhang/10682593.shtml",
+      "officialCertUrl": "https://cn.pcgs.com/cert/90428771",
+      "price": 800,
+      "priceWithFee": 848,
+      "transactedAt": "2026-12-11 20:50:00",
+      "productCode": "910679003",
+      "verificationStatus": "official_pending",
+      "saleStatus": "已售",
+      "keywords": "银,币,26.69克,明治,治二,二十,十七,七年,年日,日本,本克,克银,银币,外国/特区"
+    }
+  ]
+}

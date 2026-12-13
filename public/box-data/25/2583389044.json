@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "query": "2583389044",
+  "match": "exact",
+  "records": [
+    {
+      "normalizedBoxCode": "2583389044",
+      "displayBoxCode": "2583389-044",
+      "gradingCompany": "NGC",
+      "grade": "待复核",
+      "coinName": "第一版人民币列车（七位数）50元",
+      "platform": "赵涌在线",
+      "detailUrl": "https://zhaoonline.com/diyibanrenminbi/10644654.shtml",
+      "officialCertUrl": "https://www.ngccoin.com/certlookup/2583389-044/",
+      "price": 1560,
+      "priceWithFee": 1716,
+      "transactedAt": "2026-12-10 21:35:20",
+      "productCode": "905677007",
+      "evidenceImageUrl": "https://img3.zhaoonline.com/2026/47/905677007B.jpg",
+      "ocrConfidence": 28,
+      "verificationStatus": "official_pending",
+      "saleStatus": "已售",
+      "keywords": "币,第一,一版,版人,人民,民币,币列,列车,车七,七位,位数,数元"
+    }
+  ]
+}

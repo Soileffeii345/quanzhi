@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "query": "6049071010",
+  "match": "exact",
+  "records": [
+    {
+      "normalizedBoxCode": "6049071010",
+      "displayBoxCode": "6049071-010",
+      "gradingCompany": "NGC",
+      "grade": "待复核",
+      "coinName": "第一版人民币耙地与工厂100元空心五星水印正面票样",
+      "platform": "赵涌在线",
+      "detailUrl": "https://zhaoonline.com/diyibanrenminbi/10690734.shtml",
+      "officialCertUrl": "https://www.ngccoin.com/certlookup/6049071-010/",
+      "price": 900,
+      "priceWithFee": 990,
+      "transactedAt": "2026-12-12 21:36:00",
+      "productCode": "911147004",
+      "evidenceImageUrl": "https://img3.zhaoonline.com/2026/50/911147004B.jpg",
+      "ocrConfidence": 37,
+      "verificationStatus": "official_pending",
+      "saleStatus": "已售",
+      "keywords": "币,钞,第一,一版,版人,人民,民币,币耙,耙地,地与,与工,工厂,厂元,元空,空心,心五,五星,星水,水印,印正,正面,面票,票样"
+    }
+  ]
+}

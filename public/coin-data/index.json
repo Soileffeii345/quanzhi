@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-12T14:08:16.576Z",
-  "totalCoins": 2701,
-  "totalSales": 9729,
+  "generatedAt": "2026-12-13T10:35:47.058Z",
+  "totalCoins": 2707,
+  "totalSales": 9742,
   "coins": [
     {
       "coinName": "2025年中国龙31.104克普制银币",
@@ -474,6 +474,16 @@
       "priceHigh": 1040
     },
     {
+      "coinName": "第三版人民币2元五星水印",
+      "slug": "09b03f7a",
+      "saleCount": 22,
+      "keywords": "币,第三,三版,版人,人民,民币,币元,元五,五星,星水,水印",
+      "latestPrice": 920,
+      "latestDate": "2026-12-12 21:24:00",
+      "priceLow": 840,
+      "priceHigh": 5000
+    },
+    {
       "coinName": "第四套/第四版人民币1980年版5元",
       "slug": "784a7d33",
       "saleCount": 21,
@@ -482,16 +492,6 @@
       "latestDate": "2026-10-06 21:37:45",
       "priceLow": 90,
       "priceHigh": 820
-    },
-    {
-      "coinName": "第三版人民币2元五星水印",
-      "slug": "09b03f7a",
-      "saleCount": 21,
-      "keywords": "币,第三,三版,版人,人民,民币,币元,元五,五星,星水,水印",
-      "latestPrice": 1620,
-      "latestDate": "2026-08-14 19:52:40",
-      "priceLow": 840,
-      "priceHigh": 5000
     },
     {
       "coinName": "2025年吉祥文化30克精制银币",
@@ -2694,6 +2694,16 @@
       "priceHigh": 1940
     },
     {
+      "coinName": "第二版人民币火车2角",
+      "slug": "7cc2731a",
+      "saleCount": 6,
+      "keywords": "币,第二,二版,版人,人民,民币,币火,火车,车角",
+      "latestPrice": 1700,
+      "latestDate": "2026-12-12 21:23:30",
+      "priceLow": 1100,
+      "priceHigh": 3000
+    },
+    {
       "coinName": "第三版人民币背绿水印1角",
       "slug": "50b56540",
       "saleCount": 6,
@@ -3422,16 +3432,6 @@
       "latestDate": "2026-07-23 20:36:40",
       "priceLow": 140,
       "priceHigh": 190
-    },
-    {
-      "coinName": "第二版人民币火车2角",
-      "slug": "7cc2731a",
-      "saleCount": 5,
-      "keywords": "币,第二,二版,版人,人民,民币,币火,火车,车角",
-      "latestPrice": 2200,
-      "latestDate": "2026-08-08 21:26:35",
-      "priceLow": 1100,
-      "priceHigh": 3000
     },
     {
       "coinName": "第四套/第四版人民币1980年版100元",
@@ -4294,6 +4294,16 @@
       "priceHigh": 500
     },
     {
+      "coinName": "第一版人民币列车50元",
+      "slug": "6fb8bc96",
+      "saleCount": 4,
+      "keywords": "币,第一,一版,版人,人民,民币,币列,列车,车七,七位,位数,数元",
+      "latestPrice": 1560,
+      "latestDate": "2026-12-10 21:35:20",
+      "priceLow": 1560,
+      "priceHigh": 4500
+    },
+    {
       "coinName": "民国二十八年中央银行伍分",
       "slug": "1b636a51",
       "saleCount": 4,
@@ -4322,6 +4332,16 @@
       "latestDate": "2026-07-21 21:51:35",
       "priceLow": 310,
       "priceHigh": 750
+    },
+    {
+      "coinName": "第二版人民币水库5角深版无水印",
+      "slug": "61c45e04",
+      "saleCount": 4,
+      "keywords": "币,第二,二版,版人,人民,民币,币水,水库,库角,角深,深版,版无,无水,水印",
+      "latestPrice": 270,
+      "latestDate": "2026-12-10 22:02:50",
+      "priceLow": 270,
+      "priceHigh": 960
     },
     {
       "coinName": "1997年生肖31.104克银币",
@@ -5904,16 +5924,6 @@
       "priceHigh": 1920
     },
     {
-      "coinName": "第一版人民币列车50元",
-      "slug": "6fb8bc96",
-      "saleCount": 3,
-      "keywords": "币,第一,一版,版人,人民,民币,币列,列车,车七,七位,位数,数元",
-      "latestPrice": 4500,
-      "latestDate": "2026-09-05 21:08:10",
-      "priceLow": 3400,
-      "priceHigh": 4500
-    },
-    {
       "coinName": "1997年银币",
       "slug": "4a6644ea",
       "saleCount": 3,
@@ -5934,14 +5944,24 @@
       "priceHigh": 2800
     },
     {
-      "coinName": "第二版人民币水库5角深版无水印",
-      "slug": "61c45e04",
+      "coinName": "第一版人民币六和塔20元",
+      "slug": "13f4dbf7",
       "saleCount": 3,
-      "keywords": "币,第二,二版,版人,人民,民币,币水,水库,库角,角深,深版,版无,无水,水印",
-      "latestPrice": 960,
-      "latestDate": "2026-07-30 21:34:40",
-      "priceLow": 390,
-      "priceHigh": 960
+      "keywords": "币,第一,一版,版人,人民,民币,币六,六和,和塔,塔蓝,蓝色,色元",
+      "latestPrice": 1720,
+      "latestDate": "2026-12-10 21:49:55",
+      "priceLow": 1720,
+      "priceHigh": 6100
+    },
+    {
+      "coinName": "第一版人民币颐和园200元",
+      "slug": "6635b123",
+      "saleCount": 3,
+      "keywords": "币,第一,一版,版人,人民,民币,币颐,颐和,和园,园元",
+      "latestPrice": 3650,
+      "latestDate": "2026-12-10 21:50:30",
+      "priceLow": 3650,
+      "priceHigh": 41000
     },
     {
       "coinName": "2010年熊猫31.104克普制银币",
@@ -8434,16 +8454,6 @@
       "priceHigh": 350
     },
     {
-      "coinName": "第一版人民币六和塔20元",
-      "slug": "13f4dbf7",
-      "saleCount": 2,
-      "keywords": "币,第一,一版,版人,人民,民币,币六,六和,和塔,塔蓝,蓝色,色元",
-      "latestPrice": 5200,
-      "latestDate": "2026-07-23 21:09:40",
-      "priceLow": 5200,
-      "priceHigh": 6100
-    },
-    {
       "coinName": "民国三十四年冀南银行伍百圆",
       "slug": "1d0e436a",
       "saleCount": 2,
@@ -8492,16 +8502,6 @@
       "latestDate": "2026-08-04 20:56:05",
       "priceLow": 180,
       "priceHigh": 230
-    },
-    {
-      "coinName": "第一版人民币颐和园200元",
-      "slug": "6635b123",
-      "saleCount": 2,
-      "keywords": "币,第一,一版,版人,人民,民币,币颐,颐和,和园,园元",
-      "latestPrice": 4500,
-      "latestDate": "2026-07-16 20:38:40",
-      "priceLow": 4500,
-      "priceHigh": 41000
     },
     {
       "coinName": "民国三十三年中央银行伍拾圆",
@@ -9132,6 +9132,16 @@
       "latestDate": "2026-08-04 19:16:25",
       "priceLow": 130,
       "priceHigh": 130
+    },
+    {
+      "coinName": "第一版人民币工农10元无水印",
+      "slug": "2f7a8f6e",
+      "saleCount": 2,
+      "keywords": "币,第一,一版,版人,人民,民币,币工,工农,农元,元无,无水,水印",
+      "latestPrice": 1760,
+      "latestDate": "2026-12-12 21:19:30",
+      "priceLow": 1760,
+      "priceHigh": 2050
     },
     {
       "coinName": "民国三十八年广东省银行大洋票拾圆",
@@ -14034,6 +14044,16 @@
       "priceHigh": 11200
     },
     {
+      "coinName": "第一版人民币工农1元票样",
+      "slug": "3a4c8047",
+      "saleCount": 1,
+      "keywords": "币,钞,第一,一版,版人,人民,民币,币工,工农,农元,元票,票样",
+      "latestPrice": 2050,
+      "latestDate": "2026-12-12 21:02:30",
+      "priceLow": 2050,
+      "priceHigh": 2050
+    },
+    {
       "coinName": "第一版人民币军舰10000元菱花水印",
       "slug": "69b7bd36",
       "saleCount": 1,
@@ -14912,6 +14932,16 @@
       "latestDate": "2026-07-18 19:26:35",
       "priceLow": 170,
       "priceHigh": 170
+    },
+    {
+      "coinName": "第二版人民币井冈山龙源口3元票样",
+      "slug": "284414c0",
+      "saleCount": 1,
+      "keywords": "币,钞,第二,二版,版人,人民,民币,币井,井冈,冈山,山龙,龙源,源口,口元,元票,票样",
+      "latestPrice": 11400,
+      "latestDate": "2026-12-10 21:41:10",
+      "priceLow": 11400,
+      "priceHigh": 11400
     },
     {
       "coinName": "民国三十一年中国银行伍拾圆",
@@ -16252,16 +16282,6 @@
       "latestDate": "2026-07-21 19:14:05",
       "priceLow": 500,
       "priceHigh": 500
-    },
-    {
-      "coinName": "第一版人民币工农10元无水印",
-      "slug": "2f7a8f6e",
-      "saleCount": 1,
-      "keywords": "币,第一,一版,版人,人民,民币,币工,工农,农元,元无,无水,水印",
-      "latestPrice": 2050,
-      "latestDate": "2026-07-09 20:20:00",
-      "priceLow": 2050,
-      "priceHigh": 2050
     },
     {
       "coinName": "第一版人民币牧羊5000元",
@@ -19964,6 +19984,16 @@
       "priceHigh": 810
     },
     {
+      "coinName": "第一版人民币耙地与工厂100元空心五星水印正面票样",
+      "slug": "46b00c2f",
+      "saleCount": 1,
+      "keywords": "币,钞,第一,一版,版人,人民,民币,币耙,耙地,地与,与工,工厂,厂元,元空,空心,心五,五星,星水,水印,印正,正面,面票,票样",
+      "latestPrice": 900,
+      "latestDate": "2026-12-12 21:36:00",
+      "priceLow": 900,
+      "priceHigh": 900
+    },
+    {
       "coinName": "1918年俄国纸币",
       "slug": "0e704a3a",
       "saleCount": 1,
@@ -22612,6 +22642,16 @@
       "latestDate": "2026-08-06 19:38:05",
       "priceLow": 540,
       "priceHigh": 540
+    },
+    {
+      "coinName": "民国七年广东省银行兑换券伍拾圆",
+      "slug": "111456c4",
+      "saleCount": 1,
+      "keywords": "银,历史币,民国,国七,七年,年广,广东,东省,省银,银行,行兑,兑换,换券,券伍,伍拾,拾圆",
+      "latestPrice": 1680,
+      "latestDate": "2026-12-10 21:40:35",
+      "priceLow": 1680,
+      "priceHigh": 1680
     },
     {
       "coinName": "1999年美国20美元纸钞",
@@ -26524,6 +26564,16 @@
       "priceHigh": 1740
     },
     {
+      "coinName": "2008年31.39克银币",
+      "slug": "49c823dd",
+      "saleCount": 1,
+      "keywords": "银,币,2008年,31.39克,年加,加拿,拿大,大水,水晶,晶雪,雪花,花系,系列,列镶,镶嵌,嵌蓝,蓝宝,宝石,石施,施华,华洛,洛世,世奇,奇水,晶克,克银,银币,外国/特区",
+      "latestPrice": 930,
+      "latestDate": "2026-12-11 21:41:20",
+      "priceLow": 930,
+      "priceHigh": 930
+    },
+    {
       "coinName": "2013年50克彩色银币",
       "slug": "73c09881",
       "saleCount": 1,
@@ -26992,6 +27042,16 @@
       "latestDate": "2026-09-28 21:36:40",
       "priceLow": 590,
       "priceHigh": 590
+    },
+    {
+      "coinName": "明治二十七年日本26.69克银币",
+      "slug": "2f179176",
+      "saleCount": 1,
+      "keywords": "银,币,26.69克,明治,治二,二十,十七,七年,年日,日本,本克,克银,银币,外国/特区",
+      "latestPrice": 800,
+      "latestDate": "2026-12-11 20:50:00",
+      "priceLow": 800,
+      "priceHigh": 800
     },
     {
       "coinName": "民国三年中国银行壹圆",

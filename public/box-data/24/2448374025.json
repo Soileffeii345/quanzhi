@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "query": "2448374025",
+  "match": "exact",
+  "records": [
+    {
+      "normalizedBoxCode": "2448374025",
+      "displayBoxCode": "2448374-025",
+      "gradingCompany": "NGC",
+      "grade": "待复核",
+      "coinName": "第一版人民币颐和园200元",
+      "platform": "赵涌在线",
+      "detailUrl": "https://zhaoonline.com/diyibanrenminbi/10644659.shtml",
+      "officialCertUrl": "https://www.ngccoin.com/certlookup/2448374-025/",
+      "price": 3650,
+      "priceWithFee": 4015,
+      "transactedAt": "2026-12-10 21:50:30",
+      "productCode": "905677012",
+      "evidenceImageUrl": "https://img3.zhaoonline.com/2026/47/905677012B.jpg",
+      "ocrConfidence": 32,
+      "verificationStatus": "official_pending",
+      "saleStatus": "已售",
+      "keywords": "币,第一,一版,版人,人民,民币,币颐,颐和,和园,园元"
+    }
+  ]
+}

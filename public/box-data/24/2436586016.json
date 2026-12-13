@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "query": "2436586016",
+  "match": "exact",
+  "records": [
+    {
+      "normalizedBoxCode": "2436586016",
+      "displayBoxCode": "2436586-016",
+      "gradingCompany": "NGC",
+      "grade": "待复核",
+      "coinName": "第三版人民币2元五星水印",
+      "platform": "赵涌在线",
+      "detailUrl": "https://zhaoonline.com/disanbanrenminbi/10671477.shtml",
+      "officialCertUrl": "https://www.ngccoin.com/certlookup/2436586-016/",
+      "price": 920,
+      "priceWithFee": 993.6,
+      "transactedAt": "2026-12-12 21:24:00",
+      "productCode": "908705009",
+      "evidenceImageUrl": "https://img3.zhaoonline.com/2026/49/908705009B.jpg",
+      "ocrConfidence": 33,
+      "verificationStatus": "official_pending",
+      "saleStatus": "已售",
+      "keywords": "币,第三,三版,版人,人民,民币,币元,元五,五星,星水,水印"
+    }
+  ]
+}

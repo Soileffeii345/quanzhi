@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "query": "2227353001",
+  "match": "exact",
+  "records": [
+    {
+      "normalizedBoxCode": "2227353001",
+      "displayBoxCode": "2227353-001",
+      "gradingCompany": "NGC",
+      "grade": "待复核",
+      "coinName": "第二版人民币井冈山龙源口3元票样",
+      "platform": "赵涌在线",
+      "detailUrl": "https://zhaoonline.com/dierbanrenminbi/10680640.shtml",
+      "officialCertUrl": "https://www.ngccoin.com/certlookup/2227353-001/",
+      "price": 11400,
+      "priceWithFee": 12312,
+      "transactedAt": "2026-12-10 21:41:10",
+      "productCode": "910519001",
+      "evidenceImageUrl": "https://img3.zhaoonline.com/2026/48/907539004B.jpg",
+      "ocrConfidence": 22,
+      "verificationStatus": "official_pending",
+      "saleStatus": "已售",
+      "keywords": "币,钞,第二,二版,版人,人民,民币,币井,井冈,冈山,山龙,龙源,源口,口元,元票,票样"
+    }
+  ]
+}

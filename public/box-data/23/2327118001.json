@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "query": "2327118001",
+  "match": "exact",
+  "records": [
+    {
+      "normalizedBoxCode": "2327118001",
+      "displayBoxCode": "2327118-001",
+      "gradingCompany": "NGC",
+      "grade": "待复核",
+      "coinName": "第一版人民币工农10元无水印",
+      "platform": "赵涌在线",
+      "detailUrl": "https://zhaoonline.com/diyibanrenminbi/10690576.shtml",
+      "officialCertUrl": "https://www.ngccoin.com/certlookup/2327118-001/",
+      "price": 1760,
+      "priceWithFee": 1936,
+      "transactedAt": "2026-12-12 21:19:30",
+      "productCode": "911177002",
+      "evidenceImageUrl": "https://img3.zhaoonline.com/2026/50/911177002B.jpg",
+      "ocrConfidence": 29,
+      "verificationStatus": "official_pending",
+      "saleStatus": "已售",
+      "keywords": "币,第一,一版,版人,人民,民币,币工,工农,农元,元无,无水,水印"
+    }
+  ]
+}

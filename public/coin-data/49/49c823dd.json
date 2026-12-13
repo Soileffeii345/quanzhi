@@ -1,0 +1,31 @@
+{
+  "coinName": "2008年31.39克银币",
+  "slug": "49c823dd",
+  "saleCount": 1,
+  "keywords": "银,币,2008年,31.39克,年加,加拿,拿大,大水,水晶,晶雪,雪花,花系,系列,列镶,镶嵌,嵌蓝,蓝宝,宝石,石施,施华,华洛,洛世,世奇,奇水,晶克,克银,银币,外国/特区",
+  "priceStats": {
+    "low": 930,
+    "high": 930,
+    "avg": 930,
+    "latest": 930
+  },
+  "records": [
+    {
+      "coinName": "2008年加拿大水晶雪花系列镶嵌蓝宝石施华洛世奇水晶31.39克银币",
+      "normalizedBoxCode": "8822206039",
+      "displayBoxCode": "8822206-039",
+      "gradingCompany": "NGC",
+      "grade": "PF 69 ULTRA CAMEO",
+      "platform": "赵涌在线",
+      "detailUrl": "https://zhaoonline.com/wgjsbizhang/10689298.shtml",
+      "officialCertUrl": "https://www.ngccoin.com/certlookup/8822206-039/69/",
+      "price": 930,
+      "priceWithFee": 985.8,
+      "transactedAt": "2026-12-11 21:41:20",
+      "productCode": "910843012",
+      "verificationStatus": "official_pending",
+      "saleStatus": "已售",
+      "keywords": "银,币,2008年,31.39克,年加,加拿,拿大,大水,水晶,晶雪,雪花,花系,系列,列镶,镶嵌,嵌蓝,蓝宝,宝石,石施,施华,华洛,洛世,世奇,奇水,晶克,克银,银币,外国/特区"
+    }
+  ]
+}

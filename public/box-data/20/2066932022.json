@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "query": "2066932022",
+  "match": "exact",
+  "records": [
+    {
+      "normalizedBoxCode": "2066932022",
+      "displayBoxCode": "2066932-022",
+      "gradingCompany": "NGC",
+      "grade": "待复核",
+      "coinName": "第一版人民币工农1元票样",
+      "platform": "赵涌在线",
+      "detailUrl": "https://zhaoonline.com/diyibanrenminbi/10690732.shtml",
+      "officialCertUrl": "https://www.ngccoin.com/certlookup/2066932-022/",
+      "price": 2050,
+      "priceWithFee": 2255,
+      "transactedAt": "2026-12-12 21:02:30",
+      "productCode": "911147002",
+      "evidenceImageUrl": "https://img3.zhaoonline.com/2026/50/911147002B.jpg",
+      "ocrConfidence": 27,
+      "verificationStatus": "official_pending",
+      "saleStatus": "已售",
+      "keywords": "币,钞,第一,一版,版人,人民,民币,币工,工农,农元,元票,票样"
+    }
+  ]
+}

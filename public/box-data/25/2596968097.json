@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "query": "2596968097",
+  "match": "exact",
+  "records": [
+    {
+      "normalizedBoxCode": "2596968097",
+      "displayBoxCode": "2596968-097",
+      "gradingCompany": "NGC",
+      "grade": "待复核",
+      "coinName": "第二版人民币火车2角",
+      "platform": "赵涌在线",
+      "detailUrl": "https://zhaoonline.com/dierbanrenminbi/10671476.shtml",
+      "officialCertUrl": "https://www.ngccoin.com/certlookup/2596968-097/",
+      "price": 1700,
+      "priceWithFee": 1836,
+      "transactedAt": "2026-12-12 21:23:30",
+      "productCode": "908705008",
+      "evidenceImageUrl": "https://img3.zhaoonline.com/2026/49/908705008B.jpg",
+      "ocrConfidence": 26,
+      "verificationStatus": "official_pending",
+      "saleStatus": "已售",
+      "keywords": "币,第二,二版,版人,人民,民币,币火,火车,车角"
+    }
+  ]
+}
